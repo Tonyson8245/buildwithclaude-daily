@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-04",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "to-spec",
+      "name": "to-spec",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/to-spec"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "para-memory-files",
+      "name": "para-memory-files",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/para-memory-files"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "docker-playwright",
+      "name": "Playwright",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/docker-playwright"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-scrapling",
+      "name": "Scrapling MCP Server",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-scrapling"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "everything-claude-code",
+      "name": "Everything Claude Code",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/affaan-m/everything-claude-code"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "agent-skills",
+      "name": "Agent Skills (addyosmani)",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

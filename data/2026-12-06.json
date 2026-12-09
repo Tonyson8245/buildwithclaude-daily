@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-06",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "nano-banana-edit",
+      "name": "nano-banana-edit",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/nano-banana-edit"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "paperclip-create-agent",
+      "name": "paperclip-create-agent",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/paperclip-create-agent"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "lark-doc",
+      "name": "lark-doc",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/lark-doc"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-mcp-server-browser",
+      "name": "Mcp Server Browser",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-mcp-server-browser"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-mcp-server-commands",
+      "name": "Mcp Server Commands",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-mcp-server-commands"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-skills-search",
+      "name": "Agent Skills Search Server",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-skills-search"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "gstack",
+      "name": "Gstack",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/garrytan/gstack"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/JuliusBrussee/caveman"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "claude-mem",
+      "name": "Claude Mem",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/thedotmack/claude-mem"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

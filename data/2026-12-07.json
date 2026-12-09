@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "liquid-glass",
+      "name": "liquid-glass",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/liquid-glass"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "ask-matt",
+      "name": "ask-matt",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/ask-matt"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-genai-toolbox",
+      "name": "MCP Toolbox for Databases",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-genai-toolbox"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-mobile-mcp",
+      "name": "Mobile",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-mobile-mcp"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "rea",
+      "name": "Rea",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/morluto/rea"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "openclaw",
+      "name": "Openclaw",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/openclaw/openclaw"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

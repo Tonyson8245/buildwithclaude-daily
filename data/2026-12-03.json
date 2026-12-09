@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "brainstorming",
+      "name": "brainstorming",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/brainstorming"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "remotion-interactivity",
+      "name": "remotion-interactivity",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/remotion-interactivity"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-codebase-memory-mcp",
+      "name": "Codebase Memory",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-codebase-memory-mcp"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-exa",
+      "name": "Exa",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-exa"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "skills",
+      "name": "Skills (mattpocock/skills)",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "taste-skill",
+      "name": "Taste Skill",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

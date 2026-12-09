@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-02",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "controlnet-pose",
+      "name": "controlnet-pose",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/controlnet-pose"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "design-mobile-apps",
+      "name": "design-mobile-apps",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/design-mobile-apps"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "implement-spec",
+      "name": "implement-spec",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/implement-spec"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "remotion-to-hyperframes",
+      "name": "remotion-to-hyperframes",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/remotion-to-hyperframes"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-browser-use",
+      "name": "Browser Use",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-browser-use"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-context7",
+      "name": "Context7",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-context7"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-chrome-devtools-mcp"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-figma-context-mcp",
+      "name": "Figma Context MCP",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-figma-context-mcp"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "superpowers",
+      "name": "Superpowers (obra/superpowers)",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "skills",
+      "name": "Skills (anthropics/skills)",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "ui-ux-pro-max-skill",
+      "name": "Ui Ux Pro Max Skill",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "impeccable",
+      "name": "Impeccable",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

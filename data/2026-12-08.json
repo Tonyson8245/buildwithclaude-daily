@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "website-builder",
+      "name": "website-builder",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/website-builder"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "edithere",
+      "name": "edithere",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/edithere"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-mcp-server-search",
+      "name": "Mcp Server Search",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-mcp-server-search"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-repowise",
+      "name": "Repowise",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-repowise"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "prompts.chat",
+      "name": "Prompts.chat",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/f/prompts.chat"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "orca",
+      "name": "Orca",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ],
+      "images": []
+    }
+  ]
+}

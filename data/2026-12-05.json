@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-05",
+  "title": "오늘의 buildwithclaude",
+  "note": "이 날짜의 한국어 설명 본문은 따로 저장된 파일이 없어, 소개한 항목 목록과 링크만 실었어요.",
+  "items": [
+    {
+      "slug": "repo-intake-and-plan",
+      "name": "repo-intake-and-plan",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/repo-intake-and-plan"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "ai-image-generation",
+      "name": "ai-image-generation",
+      "category": "skill",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude 스킬 페이지",
+          "url": "https://buildwithclaude.com/skill/ai-image-generation"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-claude-flow",
+      "name": "Claude Flow",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-claude-flow"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "official-mcp-mcp-server-filesystem",
+      "name": "Mcp Server Filesystem",
+      "category": "mcp",
+      "description": "",
+      "links": [
+        {
+          "label": "buildwithclaude MCP 페이지",
+          "url": "https://buildwithclaude.com/mcp-server/official-mcp-mcp-server-filesystem"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "n8n",
+      "name": "N8n",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/n8n-io/n8n"
+        }
+      ],
+      "images": []
+    },
+    {
+      "slug": "ponytail",
+      "name": "Ponytail",
+      "category": "plugin",
+      "description": "",
+      "links": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "images": []
+    }
+  ]
+}
