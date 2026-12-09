@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>remotion-markup · 2026-12-09 · 오늘의 buildwithclaude</title>
+<meta name="description" content="코드로 영상을 만드는 Remotion을 쓸 때 Claude가 따르는 ‘작업 가이드’">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-09.html">2026년 12월 9일 (수)</a></li><li class="sep">›</li><li aria-current="page">remotion-markup</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.09</span></div>
+    <h1>remotion-markup</h1>
+    <p class="hero-sub">코드로 영상을 만드는 Remotion을 쓸 때 Claude가 따르는 ‘작업 가이드’</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p><strong>Remotion</strong>(리모션)은 React 코드로 영상을 만드는 도구예요. 이 스킬은 Remotion의 React 마크업을 쓸 때 지켜야 할 <strong>콘텐츠·애니메이션·효과 기준</strong>을 Claude에게 알려 줘요.</p>
+<p>스킬은 Claude의 지식을 넓혀 주는 <strong>마크다운 파일</strong>이에요. <code>~/.claude/skills/</code>에 두면 Claude가 상황에 맞춰 자동으로 읽어요.</p>
+<h4 class="sub">핵심 규칙: 시간이 아니라 ‘프레임’으로</h4>
+<ul><li>👎 Remotion에서는 CSS <code>transition</code> / <code>animation</code>, Tailwind 애니메이션 클래스가 영상에 제대로 나오지 않아 고쳐 써야 해요.</li><li>👍 <code>useCurrentFrame()</code>과 <code>interpolate()</code>로 몇 번째 프레임인지에 따라 값을 계산해요.</li><li><code>fps</code>는 <code>useVideoConfig()</code>에서 가져와서 초→프레임을 계산해요.</li><li><code>useCurrentFrame()</code>은 꼭 필요한 가장 작은 컴포넌트에서만 써요.</li><li><code>transform</code> 문자열보다 <code>scale</code>·<code>translate</code>·<code>rotate</code> 속성을 써요.</li></ul>
+<h4 class="sub">가이드가 다루는 주제 (일부)</h4>
+<ul><li>미디어: 영상·오디오·이미지·GIF·Lottie, <code>public/</code> 폴더와 <code>staticFile()</code></li><li>타이밍: 시퀀싱(지연·자르기)·장면 전환</li><li>효과: 모션 블러, 블러·글로우·비네트 등 내장 이펙트, 색 보정</li><li>확장: 3D(Three.js), 지도, 효과음, 오디오 시각화, 자막</li><li>글꼴: Google Fonts, 로컬 글꼴</li></ul>
+<h4 class="sub">설치 방법</h4>
+<ul><li>어느 프로젝트에서나: <code>npx skills add remotion-dev/skills</code></li><li>Remotion 프로젝트 안에서: <code>npx remotion skills add</code></li></ul>
+<p>같이 있는 형제 스킬 (README): remotion-create(새 프로젝트·영상 만들기), remotion-studio(미리보기), remotion-render(영상 렌더링), remotion-best-practices(어떤 스킬을 쓸지 모를 때)</p>
+<p><strong>용어</strong> Remotion = React 코드로 영상을 만드는 도구 · 스킬 = Claude에게 주는 작업 설명서 · 프레임 = 영상을 이루는 낱장의 그림 · fps = 1초에 보여 주는 프레임 수</p>
+    </div>
+    <div class="tags"><span class="tag">설치 955 (사이트 표기)</span><span class="tag">Vue 작업과는 관련 적음</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/remotion-markup" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://www.remotion.dev/docs/agents/skills" target="_blank" rel="noopener noreferrer">Remotion Agent Skills 문서 ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-3">
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/remotion-markup-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/remotion-markup-1.png" alt="remotion-markup 설명 이미지 1/3" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 3 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/remotion-markup-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/remotion-markup-2.png" alt="remotion-markup 설명 이미지 2/3" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 3 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/remotion-markup-3.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/remotion-markup-3.png" alt="remotion-markup 설명 이미지 3/3" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>3 / 3 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 / remotion-dev/skills README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><span></span><a class="nav-day" href="../2026-12-09.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="react-bits.html"><small>다음 항목 →</small><span>react-bits</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

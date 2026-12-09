@@ -1,25 +1,39 @@
 # 오늘의 buildwithclaude — 데일리 브리핑 사이트
 
 - 사이트: https://tonyson8245.github.io/buildwithclaude-daily/
-- 날짜별 페이지: https://tonyson8245.github.io/buildwithclaude-daily/daily/YYYY-MM-DD.html
+- 날짜별 페이지(2단계): https://tonyson8245.github.io/buildwithclaude-daily/daily/YYYY-MM-DD.html
+- 항목 상세 페이지(3단계): https://tonyson8245.github.io/buildwithclaude-daily/daily/YYYY-MM-DD/<slug>.html
 
 buildwithclaude.com 에서 매일 새로 소개한 Claude Code 스킬 · MCP 서버 · 플러그인 마켓플레이스를
 초급 개발자 눈높이의 한국어 설명과 설명 이미지로 정리하는 정적 사이트예요.
 빌드 도구 없이 순수 HTML/CSS 이고, GitHub Pages(main 브랜치 루트)로 배포돼요.
 
-## 구조
+## 페이지 구조 (3단계)
 
 ```
-index.html            날짜별 브리핑 목록 (최신순) — 자동 생성
-daily/YYYY-MM-DD.html 날짜별 브리핑 페이지 — 자동 생성
-data/YYYY-MM-DD.json  날짜별 데이터 (원본, 여기를 작성)
-images/YYYY-MM-DD/    항목별 설명 이미지
-assets/style.css      스타일
-tools/publish.py      생성 + 커밋 + 푸시 스크립트
-.nojekyll             GitHub Pages 의 Jekyll 처리 끄기
+1단계  index.html                     날짜별 목록 (최신순, 항목 수·카테고리 요약)
+2단계  daily/YYYY-MM-DD.html          그 날의 항목 목록 — 이름 · 카테고리 배지 · 한 줄 간편설명 · 첫 이미지 썸네일
+3단계  daily/YYYY-MM-DD/<slug>.html   항목 상세 — 전체 초급 설명 · 태그 · 링크 · 설명 이미지(눌러서 크게) · 출처
+                                      경로 표시: 목록 › 날짜 › 항목, 같은 날 안에서 이전/다음 항목 이동
 ```
 
-`index.html` 과 `daily/*.html` 은 `tools/publish.py` 가 `data/*.json` 으로 매번 새로 만들어요. 직접 고치지 마세요.
+- 2단계 카드의 한 줄 간편설명은 데이터의 `tagline` 을 써요. `tagline` 이 없으면 `description` 의 첫 문장을 자동으로 써요.
+- 설명·이미지가 없는 지난 날짜(12/2~12/8)도 같은 구조예요. 상세 페이지에는 이름·카테고리·링크와 안내 문구만 보여요.
+
+## 파일 구조
+
+```
+index.html                 1단계 날짜별 목록 — 자동 생성
+daily/YYYY-MM-DD.html      2단계 날짜 페이지 — 자동 생성
+daily/YYYY-MM-DD/*.html    3단계 항목 상세 페이지 — 자동 생성
+data/YYYY-MM-DD.json       날짜별 데이터 (원본, 여기를 작성)
+images/YYYY-MM-DD/         항목별 설명 이미지
+assets/style.css           스타일
+tools/publish.py           생성 + 커밋 + 푸시 스크립트
+.nojekyll                  GitHub Pages 의 Jekyll 처리 끄기
+```
+
+`index.html` 과 `daily/` 안의 HTML 은 `tools/publish.py` 가 `data/*.json` 으로 매번 새로 만들어요. 직접 고치지 마세요.
 
 ## 매일 배포 방법 (자동 루틴용)
 
@@ -35,9 +49,9 @@ python3 tools/publish.py --date YYYY-MM-DD
 
 스크립트가 하는 일
 - `/workspace/buildwithclaude/images/YYYY-MM-DD/` 의 이미지를 `images/YYYY-MM-DD/` 로 복사
-- `data/*.json` 전체로 `index.html` 과 모든 `daily/YYYY-MM-DD.html` 을 다시 생성
+- `data/*.json` 전체로 `index.html`(1단계), 모든 `daily/YYYY-MM-DD.html`(2단계), `daily/YYYY-MM-DD/<slug>.html`(3단계)을 다시 생성. 데이터에서 빠진 날짜·항목의 페이지는 삭제
 - 변경 사항을 커밋하고 `main` 으로 푸시 (토큰: 환경변수 `GH_BWC_DAILY_TOKEN`, 출력하지 않고 `.git/config` 에도 남기지 않음)
-- 끝에 날짜별 페이지 URL 을 출력
+- 끝에 날짜 페이지와 항목 상세 페이지 URL 을 출력
 
 옵션
 - `--no-push` : 커밋까지만
@@ -84,10 +98,10 @@ python3 tools/publish.py --date YYYY-MM-DD
 | `summary` | 선택 | 날짜 페이지 상단 부제. 없으면 항목 수를 자동 계산 |
 | `note` | 선택 | 페이지 위 안내 문구 (예: 설명 본문이 없는 지난 날짜) |
 | `items[]` | 필수 | 소개 항목. 비어 있으면 그 날짜는 페이지를 만들지 않음 |
-| `items[].slug` | 필수 | 영문 소문자·숫자·하이픈. 페이지 안 앵커(`#slug`)와 이미지 파일 이름에 사용 |
+| `items[].slug` | 필수 | 영문 소문자·숫자·하이픈. 상세 페이지 파일 이름(`daily/<date>/<slug>.html`)과 이미지 파일 이름에 사용. 하루 안에서 겹치면 자동으로 `-2` 를 붙임 |
 | `items[].name` | 필수 | 화면에 보이는 이름 |
 | `items[].category` | 필수 | `skill` \| `mcp` \| `plugin` (배지 색·그룹 순서) |
-| `items[].tagline` | 선택 | 이름 아래 한 줄 설명 |
+| `items[].tagline` | 선택 | 한 줄 간편설명. 2단계 날짜 페이지 카드와 3단계 상세 페이지 상단에 표시. 없으면 `description` 첫 문장 사용 |
 | `items[].description` | 선택 | 본문. 간단한 텍스트 규칙 지원 (아래) |
 | `items[].tags` | 선택 | 점선 태그 목록 (지표, 참고 메모 등) |
 | `items[].links` | 선택 | `{"label","url"}` 목록 (문자열 URL 만 넣어도 됨) |

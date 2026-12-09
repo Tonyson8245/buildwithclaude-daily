@@ -13,219 +13,83 @@
 <body>
 <header class="hero hero-day">
   <div class="container">
-    <a class="back" href="../index.html">← 전체 브리핑</a>
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../index.html">목록</a></li><li class="sep">›</li><li aria-current="page">2026년 12월 9일 (수)</li></ol></nav>
     <p class="eyebrow">buildwithclaude 브리핑</p>
     <h1>오늘의 buildwithclaude · 2026.12.09</h1>
     <p class="hero-sub">새로 소개하는 항목 6개 · 스킬 2 · MCP 서버 2 · 플러그인 마켓플레이스 2</p>
   </div>
 </header>
 <main class="container">
-  <nav class="toc" aria-label="항목 목차"><a class="chip chip-skill" href="#remotion-markup">remotion-markup</a><a class="chip chip-skill" href="#react-bits">react-bits</a><a class="chip chip-mcp" href="#skyvern">Skyvern</a><a class="chip chip-mcp" href="#fetch">Fetch</a><a class="chip chip-plugin" href="#nextjs">Next.js</a><a class="chip chip-plugin" href="#paperclip">Paperclip</a></nav>
   <section class="cat cat-skill" style="--c:#3B4CCA;--cl:#EAECFB">
     <h2 class="cat-title"><span class="cat-dot"></span>스킬 <small>2</small></h2>
-    <article class="item" id="remotion-markup">
-      <div class="item-head">
-        <span class="badge">스킬</span>
-        <h3 class="item-name">remotion-markup</h3>
-      </div>
-      <p class="tagline">코드로 영상을 만드는 Remotion을 쓸 때 Claude가 따르는 ‘작업 가이드’</p>
-      <div class="item-body">
-<p><strong>Remotion</strong>(리모션)은 React 코드로 영상을 만드는 도구예요. 이 스킬은 Remotion의 React 마크업을 쓸 때 지켜야 할 <strong>콘텐츠·애니메이션·효과 기준</strong>을 Claude에게 알려 줘요.</p>
-<p>스킬은 Claude의 지식을 넓혀 주는 <strong>마크다운 파일</strong>이에요. <code>~/.claude/skills/</code>에 두면 Claude가 상황에 맞춰 자동으로 읽어요.</p>
-<h4 class="sub">핵심 규칙: 시간이 아니라 ‘프레임’으로</h4>
-<ul><li>👎 Remotion에서는 CSS <code>transition</code> / <code>animation</code>, Tailwind 애니메이션 클래스가 영상에 제대로 나오지 않아 고쳐 써야 해요.</li><li>👍 <code>useCurrentFrame()</code>과 <code>interpolate()</code>로 몇 번째 프레임인지에 따라 값을 계산해요.</li><li><code>fps</code>는 <code>useVideoConfig()</code>에서 가져와서 초→프레임을 계산해요.</li><li><code>useCurrentFrame()</code>은 꼭 필요한 가장 작은 컴포넌트에서만 써요.</li><li><code>transform</code> 문자열보다 <code>scale</code>·<code>translate</code>·<code>rotate</code> 속성을 써요.</li></ul>
-<h4 class="sub">가이드가 다루는 주제 (일부)</h4>
-<ul><li>미디어: 영상·오디오·이미지·GIF·Lottie, <code>public/</code> 폴더와 <code>staticFile()</code></li><li>타이밍: 시퀀싱(지연·자르기)·장면 전환</li><li>효과: 모션 블러, 블러·글로우·비네트 등 내장 이펙트, 색 보정</li><li>확장: 3D(Three.js), 지도, 효과음, 오디오 시각화, 자막</li><li>글꼴: Google Fonts, 로컬 글꼴</li></ul>
-<h4 class="sub">설치 방법</h4>
-<ul><li>어느 프로젝트에서나: <code>npx skills add remotion-dev/skills</code></li><li>Remotion 프로젝트 안에서: <code>npx remotion skills add</code></li></ul>
-<p>같이 있는 형제 스킬 (README): remotion-create(새 프로젝트·영상 만들기), remotion-studio(미리보기), remotion-render(영상 렌더링), remotion-best-practices(어떤 스킬을 쓸지 모를 때)</p>
-<p><strong>용어</strong> Remotion = React 코드로 영상을 만드는 도구 · 스킬 = Claude에게 주는 작업 설명서 · 프레임 = 영상을 이루는 낱장의 그림 · fps = 1초에 보여 주는 프레임 수</p>
-      </div>
-      <div class="tags"><span class="tag">설치 955 (사이트 표기)</span><span class="tag">Vue 작업과는 관련 적음</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/remotion-markup" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://www.remotion.dev/docs/agents/skills" target="_blank" rel="noopener noreferrer">Remotion Agent Skills 문서 ↗</a></div>
-      <div class="gallery gallery-3">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/remotion-markup-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/remotion-markup-1.png" alt="remotion-markup 설명 이미지 1/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/remotion-markup-2.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/remotion-markup-2.png" alt="remotion-markup 설명 이미지 2/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>2 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/remotion-markup-3.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/remotion-markup-3.png" alt="remotion-markup 설명 이미지 3/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>3 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude 스킬 페이지 / remotion-dev/skills README</p>
-    </article>
-    <article class="item" id="react-bits">
-      <div class="item-head">
-        <span class="badge">스킬</span>
-        <h3 class="item-name">react-bits</h3>
-      </div>
-      <p class="tagline">React용 애니메이션 UI 컴포넌트를 ‘기억’이 아니라 ‘실제 소스’로 가져오는 스킬</p>
-      <div class="item-body">
-<p>React Bits(reactbits.dev)는 애니메이션 UI 컴포넌트 165개를 공개한 라이브러리예요. 이 스킬은 Claude가 그 코드를 기억으로 쓰지 않고, 공개 레지스트리에서 실시간으로 가져오게 해요.</p>
-<p><strong>165개 컴포넌트 구성</strong>: 텍스트 애니메이션 32 · 애니메이션 36 · 컴포넌트 44 · 배경 53. 각각 JS/TS × CSS/Tailwind, 총 4가지 버전으로 제공돼요. 예: 텍스트 효과 BlurText, 배경 Aurora.</p>
-<h4 class="sub">왜 ‘가져오기’가 중요한가</h4>
-<ul><li>👎 스킬 없이: 스킬 설명서의 테스트 사례에서, Aurora와 BlurText를 요청하자 그럴듯한 코드를 지어내고 의존성을 framer-motion으로 추측했어요. 실제는 motion이에요.</li><li>👍 스킬로: 레지스트리에서 현재 소스를 가져오고, 의존성도 정확히 안내해요. 레지스트리에 접속할 수 없으면 기억으로 때우지 않고 그렇다고 말해요.</li></ul>
-<h4 class="sub">사용 순서</h4>
-<ol><li>버전 고르기 — JS/TS, CSS/Tailwind (기본은 TS + Tailwind)</li><li>컴포넌트 찾기 — 165개 목록(catalog.md)에서 검색</li><li>가져오기 — <code>rb-add.mjs</code>가 소스 파일을 저장하고 npm install 줄을 알려 줘요</li><li>props 확인 — 가져온 파일의 prop 타입을 읽고 연결해요</li></ol>
-<p><strong>설치</strong>: <code>npx skills add philotheephilix/reactbits.dev-skill</code></p>
-<p><strong>용어</strong> 레지스트리 = 컴포넌트 소스를 모아 둔 공개 저장소 · props = 컴포넌트에 넘기는 설정값 · 의존성 = 컴포넌트가 동작하려면 함께 설치해야 하는 npm 패키지</p>
-      </div>
-      <div class="tags"><span class="tag">인기 지표 미확인 (방금 추가됨)</span><span class="tag">React 전용</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/react-bits" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://reactbits.dev" target="_blank" rel="noopener noreferrer">React Bits 공식 사이트 ↗</a></div>
-      <div class="gallery gallery-2">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/react-bits-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/react-bits-1.png" alt="react-bits 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/react-bits-2.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/react-bits-2.png" alt="react-bits 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude 스킬 페이지 / reactbits.dev-skill README</p>
-    </article>
+    <div class="card-grid">
+      <a class="mini-card has-thumb" href="2026-12-09/remotion-markup.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/remotion-markup-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">스킬</span></div>
+          <h3 class="card-name">remotion-markup</h3>
+          <p class="card-summary">코드로 영상을 만드는 Remotion을 쓸 때 Claude가 따르는 ‘작업 가이드’</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 3장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+      <a class="mini-card has-thumb" href="2026-12-09/react-bits.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/react-bits-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">스킬</span></div>
+          <h3 class="card-name">react-bits</h3>
+          <p class="card-summary">React용 애니메이션 UI 컴포넌트를 ‘기억’이 아니라 ‘실제 소스’로 가져오는 스킬</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 2장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+    </div>
   </section>
   <section class="cat cat-mcp" style="--c:#0E9F8E;--cl:#E1F5F2">
     <h2 class="cat-title"><span class="cat-dot"></span>MCP 서버 <small>2</small></h2>
-    <article class="item" id="skyvern">
-      <div class="item-head">
-        <span class="badge">MCP 서버</span>
-        <h3 class="item-name">Skyvern</h3>
-      </div>
-      <p class="tagline">AI가 웹사이트를 보고 클릭·입력·데이터 수집을 대신하는 브라우저 자동화</p>
-      <div class="item-body">
-<p>LLM(AI)과 컴퓨터 비전으로 브라우저 작업을 자동화해요. 웹사이트를 이동하고, 클릭하고, 양식을 채우고, 데이터를 가져와요.</p>
-<h4 class="sub">예전 방식과 비교</h4>
-<ul><li>👎 예전 방식: 사이트마다 맞춤 스크립트를 짜고, DOM·XPath로 요소를 찾아서 화면 구성이 바뀌면 깨지기 쉬웠어요.</li><li>👍 Skyvern: Vision LLM이 화면을 보고 판단해요. 처음 보는 사이트도, 레이아웃이 바뀌어도 대응할 수 있다고 README는 설명해요.</li></ul>
-<p>내부 구조 (README): 여러 에이전트가 팀으로 웹사이트를 이해하고, 계획을 세우고, Playwright 같은 브라우저 자동화 라이브러리로 실행해요.</p>
-<h4 class="sub">Skyvern SDK가 page에 추가하는 핵심 명령 4가지</h4>
-<ul><li><code>act</code> 자연어로 행동 수행 (“로그인 버튼 눌러 줘”)</li><li><code>extract</code> 페이지에서 구조화된 데이터 추출</li><li><code>validate</code> 페이지 상태 확인 → true/false</li><li><code>prompt</code> LLM에게 자유롭게 질문 (예: 페이지 요약)</li></ul>
-<h4 class="sub">Claude Code에 추가 (사이트 안내)</h4>
-<p><code>claude mcp add --transport http skyvern https://api.skyvern.com/mcp/</code></p>
-<h4 class="sub">다른 실행 방법 (README)</h4>
-<ul><li>클라우드: app.skyvern.com — 병렬 실행, 안티봇 탐지 방지, 프록시, CAPTCHA 해결 포함</li><li>로컬: <code>pip install &quot;skyvern[server]&quot;</code> 후 <code>skyvern quickstart</code> (Python 3.11~3.13)</li><li>Docker: Docker Compose로 DB·API·UI를 한 번에</li></ul>
-<p><strong>용어</strong> MCP = AI 도구가 외부 기능을 쓰게 연결하는 표준 규격 · Playwright = 코드로 브라우저를 조작하는 라이브러리 · SDK = 코드에서 가져다 쓰는 도구 모음</p>
-      </div>
-      <div class="tags"><span class="tag">GitHub 스타 23,608 (사이트 표기)</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/official-mcp-skyvern" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/skyvern-ai/skyvern" target="_blank" rel="noopener noreferrer">Skyvern GitHub ↗</a><a class="link-btn" href="https://www.skyvern.com" target="_blank" rel="noopener noreferrer">Skyvern 공식 사이트 ↗</a></div>
-      <div class="gallery gallery-3">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/skyvern-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/skyvern-1.png" alt="Skyvern 설명 이미지 1/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/skyvern-2.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/skyvern-2.png" alt="Skyvern 설명 이미지 2/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>2 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/skyvern-3.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/skyvern-3.png" alt="Skyvern 설명 이미지 3/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>3 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude MCP 페이지 / Skyvern GitHub README</p>
-    </article>
-    <article class="item" id="fetch">
-      <div class="item-head">
-        <span class="badge">MCP 서버</span>
-        <h3 class="item-name">Fetch</h3>
-      </div>
-      <p class="tagline">웹페이지 주소(URL)를 가져와 마크다운으로 바꿔 주는 MCP 서버</p>
-      <div class="item-body">
-<p>URL의 내용을 인터넷에서 가져와 읽기 쉬운 마크다운으로 바꿔 줘요. AI가 웹페이지를 더 쉽게 읽을 수 있게 하려는 거예요.</p>
-<p><strong>흐름</strong>: 나 “이 링크 문서 읽고 설명해 줘” → Claude Code가 MCP로 연결 → Fetch가 주소에서 HTML을 가져와요 → 마크다운으로 바꿔 Claude가 읽고 답해요</p>
-<h4 class="sub">fetch 도구의 설정값 (README)</h4>
-<ul><li><code>url</code> 가져올 주소 (필수)</li><li><code>max_length</code> 돌려줄 최대 글자 수 (기본 5000)</li><li><code>start_index</code> 이 글자 위치부터 읽기 (잘린 긴 글을 이어서 읽을 때)</li><li><code>raw</code> 마크다운 변환 없이 원문 그대로</li></ul>
-<h4 class="sub">설치</h4>
-<ul><li>사이트 안내: <code>docker mcp server enable mcp/fetch</code> (Docker Desktop 실행 중 + Docker MCP Toolkit 활성화 필요)</li><li>다른 방법 (README): <code>uvx mcp-server-fetch</code>, 또는 <code>pip install mcp-server-fetch</code> 후 <code>python -m mcp_server_fetch</code> (Python 3.11.5 이상)</li></ul>
-<h4 class="sub">기본으로 걸려 있는 안전 장치</h4>
-<ul><li>로컬·사내(사설) IP와 클라우드 메타데이터 주소는 기본 차단</li><li>AI가 요청할 때는 사이트의 robots.txt를 기본으로 따라요</li><li>응답은 최대 5MiB까지만 읽어요</li><li>읽기 전용(<code>readOnlyHint</code>) 도구예요</li></ul>
-<p><strong>용어</strong> 마크다운 = 제목·목록 같은 구조를 간단한 기호로 적는 텍스트 형식 · HTML = 웹페이지를 만드는 원본 코드</p>
-      </div>
-      <div class="tags"><span class="tag">Docker 풀 2,027,484 (카탈로그 표기)</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-fetch" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/modelcontextprotocol/servers/tree/main/src/fetch" target="_blank" rel="noopener noreferrer">MCP servers GitHub (fetch) ↗</a></div>
-      <div class="gallery gallery-2">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/fetch-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/fetch-1.png" alt="Fetch 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/fetch-2.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/fetch-2.png" alt="Fetch 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude / MCP servers README</p>
-    </article>
+    <div class="card-grid">
+      <a class="mini-card has-thumb" href="2026-12-09/skyvern.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/skyvern-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">MCP 서버</span></div>
+          <h3 class="card-name">Skyvern</h3>
+          <p class="card-summary">AI가 웹사이트를 보고 클릭·입력·데이터 수집을 대신하는 브라우저 자동화</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 3장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+      <a class="mini-card has-thumb" href="2026-12-09/fetch.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/fetch-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">MCP 서버</span></div>
+          <h3 class="card-name">Fetch</h3>
+          <p class="card-summary">웹페이지 주소(URL)를 가져와 마크다운으로 바꿔 주는 MCP 서버</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 2장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+    </div>
   </section>
   <section class="cat cat-plugin" style="--c:#E08A1E;--cl:#FCF0DC">
     <h2 class="cat-title"><span class="cat-dot"></span>플러그인 마켓플레이스 <small>2</small></h2>
-    <article class="item" id="nextjs">
-      <div class="item-head">
-        <span class="badge">플러그인 마켓플레이스</span>
-        <h3 class="item-name">Next.js</h3>
-      </div>
-      <p class="tagline">Next.js 플러그인 마켓플레이스 — 확인된 사실과 아직 확인 못 한 것을 나눠서 정리했어요</p>
-      <div class="item-body">
-<p>buildwithclaude에는 “<strong>The React Framework</strong>”로 올라와 있어요. Next.js는 React 기능을 확장해 <strong>풀스택 웹앱</strong>을 만들게 해 주는 프레임워크예요(공식 README).</p>
-<p><strong>연결 방법</strong>: <code>/plugin marketplace add vercel/next.js</code></p>
-<h4 class="sub">✅ 확인된 사실</h4>
-<ul><li>Vercel이 제공하는 <strong>공식</strong> Claude Code 마켓플레이스 (이름 nextjs)</li><li>설명: Cache Components 도입·최적화, Partial Prefetching 도입, 실행 중인 dev 서버 기준으로 동작 검증</li><li>저장소 <code>skills</code> 폴더에 <code>next-*</code> 스킬 7개 폴더(캐시·프리페칭·번들·성능 등)</li></ul>
-<h4 class="sub">❓ 아직 미확인</h4>
-<ul><li>각 스킬이 구체적으로 어떻게 동작하는지</li><li>설치 후 쓰는 명령·사용 예시</li></ul>
-<p><strong>용어</strong> 마켓플레이스 = 플러그인·스킬을 모아 놓은 목록 저장소 · Cache Components / Partial Prefetching = Next.js의 캐싱·미리 불러오기 관련 기능 (세부 내용은 미확인)</p>
-      </div>
-      <div class="tags"><span class="tag">스타 144,034 (사이트 표기)</span><span class="tag">React 기반 — Vue 작업과는 거리 있음</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://github.com/vercel/next.js" target="_blank" rel="noopener noreferrer">GitHub vercel/next.js ↗</a></div>
-      <div class="gallery gallery-1">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/nextjs-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/nextjs-1.png" alt="Next.js 설명 이미지 1/1" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 1 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude 마켓플레이스 / vercel/next.js 저장소</p>
-    </article>
-    <article class="item" id="paperclip">
-      <div class="item-head">
-        <span class="badge">플러그인 마켓플레이스</span>
-        <h3 class="item-name">Paperclip</h3>
-      </div>
-      <p class="tagline">여러 AI 에이전트를 ‘회사’처럼 관리하는 오픈소스 앱</p>
-      <div class="item-body">
-<p>Node.js 서버와 React 화면으로 이뤄진 오픈소스 앱이에요. <strong>AI 에이전트 팀</strong>에 목표를 주고, 일과 비용을 한 대시보드에서 관리해요.</p>
-<p>연결 가능: Claude Code·Codex·Cursor·Gemini CLI 등. README의 비유: <strong>“OpenClaw가 직원이라면, Paperclip은 회사.”</strong></p>
-<h4 class="sub">시작은 3단계 (README)</h4>
-<ol><li><strong>목표 정하기</strong> — 예: “1위 AI 노트 앱 만들기”</li><li><strong>팀 꾸리기</strong> — CEO, CTO, 엔지니어, 디자이너 등 어떤 봇이든</li><li><strong>승인하고 실행</strong> — 전략을 검토하고 예산을 정한 뒤 시작</li></ol>
-<p><strong>주요 기능 (README)</strong>: 내 에이전트 연결, 목표 정렬, 하트비트(할 일·후속 메시지·예약 시간에 에이전트가 깨어남), 비용 관리(예산 한도에서 일시 정지), 거버넌스(승인 단계 설정), 조직도, 작업 스레드, 예약 루틴, 스킬 스튜디오</p>
-<h4 class="sub">이런 분께 맞다고 소개해요 (README)</h4>
-<ul><li>여러 에이전트를 공통 목표로 조율하고 싶을 때</li><li>에이전트를 24시간 자율 실행하면서 감사·개입도 하고 싶을 때</li><li>비용을 모니터링하고 예산을 걸고 싶을 때</li></ul>
-<p><strong>시작 방법 (README)</strong>: 계정 불필요, 직접 설치(셀프 호스팅). Node.js 24.11 이상이 필요해요.<br><code>npx paperclipai@latest onboard --yes</code></p>
-<p>코드를 짜 주는 도구가 아니라, 에이전트들의 <strong>일을 관리하는 앱</strong>이에요.</p>
-<p><strong>용어</strong> 에이전트 = 스스로 작업을 수행하는 AI · 오케스트레이션 = 여러 에이전트의 일을 조율하는 것 · 하트비트 = 에이전트를 깨우는 신호</p>
-      </div>
-      <div class="tags"><span class="tag">스타 120,300 (사이트 표기)</span></div>
-      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">GitHub paperclipai/paperclip ↗</a><a class="link-btn" href="https://paperclip.ing" target="_blank" rel="noopener noreferrer">Paperclip 공식 사이트 ↗</a></div>
-      <div class="gallery gallery-3">
-        <figure class="img-card">
-          <a href="../images/2026-12-09/paperclip-1.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/paperclip-1.png" alt="Paperclip 설명 이미지 1/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>1 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/paperclip-2.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/paperclip-2.png" alt="Paperclip 설명 이미지 2/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>2 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-        <figure class="img-card">
-          <a href="../images/2026-12-09/paperclip-3.png" target="_blank" rel="noopener"><img src="../images/2026-12-09/paperclip-3.png" alt="Paperclip 설명 이미지 3/3" loading="lazy" width="1080" height="1350"></a>
-          <figcaption>3 / 3 · 눌러서 크게 보기</figcaption>
-        </figure>
-      </div>
-      <p class="source">출처: buildwithclaude 마켓플레이스 / paperclipai/paperclip README</p>
-    </article>
+    <div class="card-grid">
+      <a class="mini-card has-thumb" href="2026-12-09/nextjs.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/nextjs-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">플러그인 마켓플레이스</span></div>
+          <h3 class="card-name">Next.js</h3>
+          <p class="card-summary">Next.js 플러그인 마켓플레이스 — 확인된 사실과 아직 확인 못 한 것을 나눠서 정리했어요</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 1장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+      <a class="mini-card has-thumb" href="2026-12-09/paperclip.html">
+        <div class="card-thumb"><img src="../images/2026-12-09/paperclip-1.png" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <div class="card-top"><span class="badge">플러그인 마켓플레이스</span></div>
+          <h3 class="card-name">Paperclip</h3>
+          <p class="card-summary">여러 AI 에이전트를 ‘회사’처럼 관리하는 오픈소스 앱</p>
+          <div class="card-meta"><span class="card-imgs">🖼 이미지 3장</span><span class="card-more">상세 설명 보기 →</span></div>
+        </div>
+      </a>
+    </div>
   </section>
-<nav class="day-nav"><a href="2026-12-08.html">← 이전 브리핑 (2026-12-08)</a><a href="../index.html">전체 목록</a><span></span></nav>
+<nav class="day-nav"><a href="2026-12-08.html">← 이전 날짜 (2026-12-08)</a><a href="../index.html">날짜별 목록</a><span></span></nav>
 </main>
 <footer class="site-footer">
   <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>

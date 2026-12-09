@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fetch · 2026-12-09 · 오늘의 buildwithclaude</title>
+<meta name="description" content="웹페이지 주소(URL)를 가져와 마크다운으로 바꿔 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-09.html">2026년 12월 9일 (수)</a></li><li class="sep">›</li><li aria-current="page">Fetch</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.09</span></div>
+    <h1>Fetch</h1>
+    <p class="hero-sub">웹페이지 주소(URL)를 가져와 마크다운으로 바꿔 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>URL의 내용을 인터넷에서 가져와 읽기 쉬운 마크다운으로 바꿔 줘요. AI가 웹페이지를 더 쉽게 읽을 수 있게 하려는 거예요.</p>
+<p><strong>흐름</strong>: 나 “이 링크 문서 읽고 설명해 줘” → Claude Code가 MCP로 연결 → Fetch가 주소에서 HTML을 가져와요 → 마크다운으로 바꿔 Claude가 읽고 답해요</p>
+<h4 class="sub">fetch 도구의 설정값 (README)</h4>
+<ul><li><code>url</code> 가져올 주소 (필수)</li><li><code>max_length</code> 돌려줄 최대 글자 수 (기본 5000)</li><li><code>start_index</code> 이 글자 위치부터 읽기 (잘린 긴 글을 이어서 읽을 때)</li><li><code>raw</code> 마크다운 변환 없이 원문 그대로</li></ul>
+<h4 class="sub">설치</h4>
+<ul><li>사이트 안내: <code>docker mcp server enable mcp/fetch</code> (Docker Desktop 실행 중 + Docker MCP Toolkit 활성화 필요)</li><li>다른 방법 (README): <code>uvx mcp-server-fetch</code>, 또는 <code>pip install mcp-server-fetch</code> 후 <code>python -m mcp_server_fetch</code> (Python 3.11.5 이상)</li></ul>
+<h4 class="sub">기본으로 걸려 있는 안전 장치</h4>
+<ul><li>로컬·사내(사설) IP와 클라우드 메타데이터 주소는 기본 차단</li><li>AI가 요청할 때는 사이트의 robots.txt를 기본으로 따라요</li><li>응답은 최대 5MiB까지만 읽어요</li><li>읽기 전용(<code>readOnlyHint</code>) 도구예요</li></ul>
+<p><strong>용어</strong> 마크다운 = 제목·목록 같은 구조를 간단한 기호로 적는 텍스트 형식 · HTML = 웹페이지를 만드는 원본 코드</p>
+    </div>
+    <div class="tags"><span class="tag">Docker 풀 2,027,484 (카탈로그 표기)</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-fetch" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/modelcontextprotocol/servers/tree/main/src/fetch" target="_blank" rel="noopener noreferrer">MCP servers GitHub (fetch) ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/fetch-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/fetch-1.png" alt="Fetch 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/fetch-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/fetch-2.png" alt="Fetch 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude / MCP servers README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="skyvern.html"><small>← 이전 항목</small><span>Skyvern</span></a><a class="nav-day" href="../2026-12-09.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="nextjs.html"><small>다음 항목 →</small><span>Next.js</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

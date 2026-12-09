@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>react-bits · 2026-12-09 · 오늘의 buildwithclaude</title>
+<meta name="description" content="React용 애니메이션 UI 컴포넌트를 ‘기억’이 아니라 ‘실제 소스’로 가져오는 스킬">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-09.html">2026년 12월 9일 (수)</a></li><li class="sep">›</li><li aria-current="page">react-bits</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.09</span></div>
+    <h1>react-bits</h1>
+    <p class="hero-sub">React용 애니메이션 UI 컴포넌트를 ‘기억’이 아니라 ‘실제 소스’로 가져오는 스킬</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p>React Bits(reactbits.dev)는 애니메이션 UI 컴포넌트 165개를 공개한 라이브러리예요. 이 스킬은 Claude가 그 코드를 기억으로 쓰지 않고, 공개 레지스트리에서 실시간으로 가져오게 해요.</p>
+<p><strong>165개 컴포넌트 구성</strong>: 텍스트 애니메이션 32 · 애니메이션 36 · 컴포넌트 44 · 배경 53. 각각 JS/TS × CSS/Tailwind, 총 4가지 버전으로 제공돼요. 예: 텍스트 효과 BlurText, 배경 Aurora.</p>
+<h4 class="sub">왜 ‘가져오기’가 중요한가</h4>
+<ul><li>👎 스킬 없이: 스킬 설명서의 테스트 사례에서, Aurora와 BlurText를 요청하자 그럴듯한 코드를 지어내고 의존성을 framer-motion으로 추측했어요. 실제는 motion이에요.</li><li>👍 스킬로: 레지스트리에서 현재 소스를 가져오고, 의존성도 정확히 안내해요. 레지스트리에 접속할 수 없으면 기억으로 때우지 않고 그렇다고 말해요.</li></ul>
+<h4 class="sub">사용 순서</h4>
+<ol><li>버전 고르기 — JS/TS, CSS/Tailwind (기본은 TS + Tailwind)</li><li>컴포넌트 찾기 — 165개 목록(catalog.md)에서 검색</li><li>가져오기 — <code>rb-add.mjs</code>가 소스 파일을 저장하고 npm install 줄을 알려 줘요</li><li>props 확인 — 가져온 파일의 prop 타입을 읽고 연결해요</li></ol>
+<p><strong>설치</strong>: <code>npx skills add philotheephilix/reactbits.dev-skill</code></p>
+<p><strong>용어</strong> 레지스트리 = 컴포넌트 소스를 모아 둔 공개 저장소 · props = 컴포넌트에 넘기는 설정값 · 의존성 = 컴포넌트가 동작하려면 함께 설치해야 하는 npm 패키지</p>
+    </div>
+    <div class="tags"><span class="tag">인기 지표 미확인 (방금 추가됨)</span><span class="tag">React 전용</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/react-bits" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://reactbits.dev" target="_blank" rel="noopener noreferrer">React Bits 공식 사이트 ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/react-bits-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/react-bits-1.png" alt="react-bits 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-09/react-bits-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-09/react-bits-2.png" alt="react-bits 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 / reactbits.dev-skill README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="remotion-markup.html"><small>← 이전 항목</small><span>remotion-markup</span></a><a class="nav-day" href="../2026-12-09.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="skyvern.html"><small>다음 항목 →</small><span>Skyvern</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>
