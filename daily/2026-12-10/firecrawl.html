@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firecrawl MCP Server · 2026-12-10 · 오늘의 buildwithclaude</title>
+<meta name="description" content="웹 검색·페이지 긁어오기·사이트 크롤링을 AI에 붙여 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-10.html">2026년 12월 10일 (목)</a></li><li class="sep">›</li><li aria-current="page">Firecrawl MCP Server</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.10</span></div>
+    <h1>Firecrawl MCP Server</h1>
+    <p class="hero-sub">웹 검색·페이지 긁어오기·사이트 크롤링을 AI에 붙여 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <p class="note">플러그인 마켓플레이스 상위 20개(사이트 stars 순)는 모두 이미 소개했어요. 새로 보이는 ECC(affaan-m/ECC)는 이미 소개한 Everything Claude Code와 설명·지표가 같아 제외했어요.</p>
+    <div class="item-body">
+<p><strong>Firecrawl</strong> 서비스를 MCP로 연결해요. 웹을 검색하고, 아무 URL이나 깔끔한 <strong>마크다운</strong>으로 가져오고, 사이트 여러 페이지를 크롤링하고, 실제 브라우저에서 클릭·입력도 할 수 있어요. PDF·문서 파싱, 페이지 변경 모니터링 기능도 있어요. Firecrawl 계정(API 키 또는 OAuth)이 필요해요.</p>
+<h4 class="sub">어떤 도구를 언제? (README)</h4>
+<ul><li><code>firecrawl_scrape</code>: 주소를 아는 페이지 한 개를 마크다운으로</li><li><code>firecrawl_map</code>: 사이트의 URL 목록만 찾기</li><li><code>firecrawl_crawl</code>: 사이트 여러 페이지 내용 (<code>limit</code> 등으로 범위 제한)</li><li><code>firecrawl_search</code>: URL 없이 검색어로 시작</li><li><code>firecrawl_interact</code>: 클릭·입력이 필요한 페이지</li><li><code>firecrawl_credit_usage</code>: 남은 크레딧 확인</li></ul>
+<h4 class="sub">설치</h4>
+<ul><li>buildwithclaude 표시 명령: <code>claude mcp add firecrawl-mcp-server -e FIRECRAWL_API_KEY=&lt;value&gt; -- npx -y firecrawl-mcp</code></li><li>claude.ai 커넥터로 (README): <code>claude mcp add --web firecrawl https://mcp.firecrawl.dev/v2/mcp-search</code> — claude.ai 유료 플랜 로그인이 필요하고 검색 전용 엔드포인트를 써요.</li></ul>
+<h4 class="sub">알아 둘 점 (README)</h4>
+<ul><li>scrape는 URL 하나씩 호출해요. 여러 URL을 한 번에 넣는 건 흔한 실수예요.</li><li>search에 <code>scrapeOptions</code>를 쓰면 결과마다 scrape 비용이 들어요.</li></ul>
+<p>토니 님 메모: 라이브러리 문서 페이지를 읽혀 정리시키는 식으로 프런트엔드 작업에 쓸 수 있어요. 이전에 소개한 Scrapling·Fetch와 비슷한 쪽이지만, 검색·크롤링·브라우저 조작까지 한 서비스로 묶인 유료 계정형이에요.</p>
+    </div>
+    <div class="tags"><span class="tag">GitHub ★ 8,025 (사이트 표기)</span><span class="tag">Firecrawl 계정 필요 (API 키·OAuth)</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/official-mcp-firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/firecrawl/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-10/firecrawl-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-10/firecrawl-1.png" alt="Firecrawl MCP Server 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-10/firecrawl-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-10/firecrawl-2.png" alt="Firecrawl MCP Server 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / firecrawl-mcp-server README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="desktop-commander.html"><small>← 이전 항목</small><span>Desktop Commander</span></a><a class="nav-day" href="../2026-12-10.html"><small>이 날짜</small><span>항목 목록</span></a><span></span></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

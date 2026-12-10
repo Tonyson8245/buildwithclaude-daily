@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>implement · 2026-12-10 · 오늘의 buildwithclaude</title>
+<meta name="description" content="스펙이나 티켓대로 구현하고, 테스트·리뷰·커밋까지 이어 주는 스킬">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-10.html">2026년 12월 10일 (목)</a></li><li class="sep">›</li><li aria-current="page">implement</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.10</span></div>
+    <h1>implement</h1>
+    <p class="hero-sub">스펙이나 티켓대로 구현하고, 테스트·리뷰·커밋까지 이어 주는 스킬</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <p class="note">플러그인 마켓플레이스 상위 20개(사이트 stars 순)는 모두 이미 소개했어요. 새로 보이는 ECC(affaan-m/ECC)는 이미 소개한 Everything Claude Code와 설명·지표가 같아 제외했어요.</p>
+    <div class="item-body">
+<p>스펙이나 티켓을 넘기면 그 내용대로 구현해요. 중간중간 <strong>타입 검사와 테스트</strong>를 돌리고, 끝나면 <strong>커밋</strong>한 뒤 <strong>코드 리뷰</strong>까지 해요. to-tickets와 같은 mattpocock/skills 묶음이에요.</p>
+<h4 class="sub">SKILL.md에 적힌 순서</h4>
+<ol><li>티켓 번호를 받으면 이슈 트래커에서 티켓(과 스펙)을 가져와 제목을 먼저 말해요. 애매하면 물어봐요.</li><li>미리 정한 지점에서 <code>tdd</code> 스킬을 불러요.</li><li>타입 검사와 단일 테스트 파일은 자주, 전체 테스트는 마지막에 한 번 돌려요.</li><li>현재 브랜치에 커밋하고, <code>code-review</code> 스킬로 리뷰한 뒤 고친 내용을 그 위에 커밋해요.</li></ol>
+<ul><li>자동으로 켜지지 않아요(<code>disable-model-invocation: true</code>). 직접 <code>/implement</code>로 불러요.</li><li>설치는 to-tickets와 같아요: <code>claude plugin install mattpocock-skills@claude-plugins-official</code> 또는 <code>npx skills@latest add mattpocock/skills</code></li></ul>
+<p><strong>용어</strong> TDD = 테스트를 먼저 쓰고 구현하는 방식 · 타입 검사 = TypeScript 오류를 미리 잡는 검사</p>
+<p>토니 님 메모: to-tickets로 나눈 티켓을 하나씩 Claude Code에 맡길 때 짝으로 쓰기 좋아요. buildwithclaude 상세 페이지 저장소 표시는 to-tickets와 같이 중국어 번역판으로 나와요.</p>
+    </div>
+    <div class="tags"><span class="tag">설치 964 (사이트 표기)</span><span class="tag">to-tickets와 함께 쓰기 좋음</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/implement" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://github.com/mattpocock/skills/blob/main/skills/engineering/implement/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md (GitHub) ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-1">
+      <figure class="img-card">
+        <a href="../../images/2026-12-10/implement-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-10/implement-1.png" alt="implement 설명 이미지 1/1" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 1 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 / mattpocock/skills README·SKILL.md</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="to-tickets.html"><small>← 이전 항목</small><span>to-tickets</span></a><a class="nav-day" href="../2026-12-10.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="desktop-commander.html"><small>다음 항목 →</small><span>Desktop Commander</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

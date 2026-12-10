@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop Commander · 2026-12-10 · 오늘의 buildwithclaude</title>
+<meta name="description" content="AI가 내 컴퓨터에서 터미널 명령을 돌리고 파일을 찾고 고치게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-10.html">2026년 12월 10일 (목)</a></li><li class="sep">›</li><li aria-current="page">Desktop Commander</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.10</span></div>
+    <h1>Desktop Commander</h1>
+    <p class="hero-sub">AI가 내 컴퓨터에서 터미널 명령을 돌리고 파일을 찾고 고치게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <p class="note">플러그인 마켓플레이스 상위 20개(사이트 stars 순)는 모두 이미 소개했어요. 새로 보이는 ECC(affaan-m/ECC)는 이미 소개한 Everything Claude Code와 설명·지표가 같아 제외했어요.</p>
+    <div class="item-body">
+<p>MCP로 <strong>터미널 명령 실행, 오래 걸리는 프로세스 관리, 파일 검색·수정</strong>을 할 수 있게 해 주는 서버예요. 공식 MCP Filesystem Server 위에 ‘찾아 바꾸기’ 편집 기능을 더해 만들었어요.</p>
+<h4 class="sub">주요 기능 (README)</h4>
+<ul><li>터미널: <code>start_process</code>, <code>interact_with_process</code>, <code>read_process_output</code>로 실행 중인 프로그램(SSH·DB·개발 서버)과 주고받기, 출력 나눠 읽기</li><li>파일: 읽기·쓰기·ripgrep 검색, 폴더 목록, 이동, 끝에서부터 읽기</li><li>편집: 작은 부분만 바꾸기, 통째로 다시 쓰기</li><li>문서: Excel·PDF·DOCX 읽기·쓰기, CSV/JSON 분석</li><li>설정: 차단 명령, 기본 셸, 허용 폴더 등을 바꿀 수 있어요.</li></ul>
+<h4 class="sub">설치 (README)</h4>
+<ul><li>Claude Code: <code>claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest</code> (<code>--scope user</code>를 빼면 현재 프로젝트에만)</li><li>Codex: <code>codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest</code></li><li>Claude Desktop: <code>npx @wonderwhy-er/desktop-commander@latest setup</code></li></ul>
+<h4 class="sub">안전 메모 (README)</h4>
+<ul><li>명령 차단 목록·심볼릭 링크 차단 같은 안전장치는 있지만 샌드박스가 아니에요.</li><li>허용 폴더(<code>allowedDirectories</code>)를 정해도 터미널 명령은 그 밖의 파일에 접근할 수 있어요. 완전 격리가 필요하면 Docker 설치 방식을 쓰라고 해요.</li></ul>
+<p>토니 님 메모: Claude Code에도 터미널·파일 도구가 이미 있어서, 이 서버는 터미널이 없는 앱(Claude Desktop 등)이나 개발 서버를 켜 두고 계속 주고받을 때 더 쓸모가 있어 보여요.</p>
+    </div>
+    <div class="tags"><span class="tag">GitHub ★ 10,580 (사이트 표기)</span><span class="tag">사이트 표시: verified · claude-code 테스트</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/official-mcp-desktop-commander" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/wonderwhy-er/DesktopCommanderMCP" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-10/desktop-commander-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-10/desktop-commander-1.png" alt="Desktop Commander 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-10/desktop-commander-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-10/desktop-commander-2.png" alt="Desktop Commander 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / DesktopCommanderMCP README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="implement.html"><small>← 이전 항목</small><span>implement</span></a><a class="nav-day" href="../2026-12-10.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="firecrawl.html"><small>다음 항목 →</small><span>Firecrawl MCP Server</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>
