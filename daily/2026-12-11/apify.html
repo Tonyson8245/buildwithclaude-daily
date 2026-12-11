@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apify Mcp Server · 2026-12-11 · 오늘의 buildwithclaude</title>
+<meta name="description" content="Apify Store의 수천 개 스크래퍼·크롤러를 AI가 찾아서 실행하게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-11.html">2026년 12월 11일 (금)</a></li><li class="sep">›</li><li aria-current="page">Apify Mcp Server</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.11</span></div>
+    <h1>Apify Mcp Server</h1>
+    <p class="hero-sub">Apify Store의 수천 개 스크래퍼·크롤러를 AI가 찾아서 실행하게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>Apify 공식 MCP 서버예요. 웹 스크래핑·데이터 추출·브라우저 자동화를 하는 미리 만든 프로그램(<strong>Actor</strong>)들을 AI가 찾아서 실행하고 결과를 읽게 해 줘요. 사이트마다 MCP 서버를 따로 설치할 필요가 없다는 게 장점이에요.</p>
+<h4 class="sub">AI가 쓰는 4단계 (README)</h4>
+<ol><li><code>search-actors</code>: 할 일에 맞는 Actor 찾기</li><li><code>fetch-actor-details</code>: 입력 형식·README·가격 확인</li><li><code>call-actor</code>: 실행(기본 30초, 최대 45초 기다림)</li><li><code>get-dataset-items</code>: 결과 데이터를 나눠 읽기</li></ol>
+<h4 class="sub">언제 쓰면 좋아요? (README 예시)</h4>
+<ul><li>여러 서비스의 요금제를 검색해서 비교할 때</li><li>문서 사이트를 크롤링해 마크다운으로 모을 때</li><li>구글 지도·리뷰·SNS 게시물 데이터를 모을 때</li></ul>
+<h4 class="sub">설치</h4>
+<ul><li>buildwithclaude 표시: <code>claude mcp add --transport http apify-mcp-server https://mcp.apify.com/</code></li><li>README: <code>claude mcp add apify &quot;https://mcp.apify.com&quot; -t http</code> (처음 쓸 때 Apify 로그인 창이 열려요)</li><li>로컬 실행: <code>npx @apify/actors-mcp-server</code> (Node.js 22+, <code>APIFY_TOKEN</code> 필요)</li></ul>
+<h4 class="sub">비용·제한 (README)</h4>
+<ul><li>연결은 무료, Actor 실행은 Apify 계정에 과금돼요(무료 플랜에 월 $5 사용량 포함).</li><li><code>maxTotalChargeUsd</code>, <code>maxItems</code>로 한 번 실행의 비용 상한을 걸 수 있어요.</li><li><code>search-actors</code> 등 일부 도구는 계정 없이도 쓸 수 있어요.</li></ul>
+<p>토니 님 메모: 이전에 소개한 Firecrawl·Scrapling과 같은 웹 데이터 수집 쪽이지만, 사이트별로 만들어진 Actor를 골라 쓰는 방식이에요.</p>
+    </div>
+    <div class="tags"><span class="tag">GitHub ★ 20,156 (사이트 표기)</span><span class="tag">사이트 표시: verified · claude-code 테스트</span><span class="tag">Apify 계정·과금</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/official-mcp-apify-mcp-server" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/apify-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/apify-1.png" alt="Apify Mcp Server 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/apify-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/apify-2.png" alt="Apify Mcp Server 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / apify/apify-mcp-server README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="seedance-2-5-image-to-video.html"><small>← 이전 항목</small><span>seedance-2-5-image-to-video</span></a><a class="nav-day" href="../2026-12-11.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="sonarqube.html"><small>다음 항목 →</small><span>Sonarqube</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

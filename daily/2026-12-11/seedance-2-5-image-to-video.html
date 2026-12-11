@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>seedance-2-5-image-to-video · 2026-12-11 · 오늘의 buildwithclaude</title>
+<meta name="description" content="사진 한 장을 4~30초 영상으로 움직이게 하는 스킬 (RunComfy 유료 API)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-11.html">2026년 12월 11일 (금)</a></li><li class="sep">›</li><li aria-current="page">seedance-2-5-image-to-video</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.11</span></div>
+    <h1>seedance-2-5-image-to-video</h1>
+    <p class="hero-sub">사진 한 장을 4~30초 영상으로 움직이게 하는 스킬 (RunComfy 유료 API)</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p>ByteDance의 영상 모델 <strong>Seedance 2.5</strong>로 정지 이미지 1장을 720p 영상(4~30초)으로 만들어 주는 스킬이에요. 말소리·효과음·음악도 같은 번에 만들 수 있어요. RunComfy 서비스의 CLI(<code>runcomfy run ...</code>)를 불러서 동작해요.</p>
+<h4 class="sub">입력값 4개가 전부예요 (SKILL.md)</h4>
+<ul><li><code>prompt</code>: 피사체와 카메라가 어떻게 움직일지 (필수)</li><li><code>image</code>: 움직일 이미지의 공개 URL (필수)</li><li><code>duration</code>: 4~30초, 기본 5초</li><li><code>generate_audio</code>: 소리 생성, 기본 켜짐</li></ul>
+<h4 class="sub">언제 쓰면 좋아요? (SKILL.md)</h4>
+<ul><li>제품 사진은 그대로 두고 움직임·빛만 더하고 싶을 때</li><li>인물 사진 한 장으로 말하는 영상을 만들 때</li><li>승인된 이미지 하나로 광고 변형을 여러 개 만들 때</li></ul>
+<h4 class="sub">준비물·설치 (SKILL.md)</h4>
+<ol><li><code>npm i -g @runcomfy/cli</code> 후 <code>runcomfy login</code> (CI에서는 <code>RUNCOMFY_TOKEN</code>)</li><li><code>npx skills add genmedia-labs/skills --skill seedance-2-5-image-to-video -g</code></li></ol>
+<p><strong>비용 (SKILL.md 표기)</strong> 초당 $0.35 → 5초 $1.75, 10초 $3.50, 30초 $10.50. 초안은 480p($0.17/s)로 먼저 뽑아 보라고 권해요.</p>
+<p><strong>한계</strong> 720p 고정, 화면 비율은 입력 이미지를 따라가요. 이미지 1장만 받고 seed가 없어 같은 결과를 다시 만들 수 없어요.</p>
+<p>토니 님 메모: 개발 작업용은 아니에요. 게임 홍보 영상이나 청첩장용 짧은 영상처럼 사진을 움직이게 하고 싶을 때 참고할 만해요(유료).</p>
+    </div>
+    <div class="tags"><span class="tag">설치 930 (사이트 표기)</span><span class="tag">유료: 초당 $0.35 (SKILL.md 표기)</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/seedance-2-5-image-to-video" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://github.com/genmedia-labs/skills/tree/main/seedance-2-5-image-to-video" target="_blank" rel="noopener noreferrer">GitHub (genmedia-labs/skills) ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/seedance-2-5-image-to-video-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/seedance-2-5-image-to-video-1.png" alt="seedance-2-5-image-to-video 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/seedance-2-5-image-to-video-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/seedance-2-5-image-to-video-2.png" alt="seedance-2-5-image-to-video 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 (genmedia-labs/skills SKILL.md 본문)</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="prisma-mongodb-upgrade.html"><small>← 이전 항목</small><span>prisma-mongodb-upgrade</span></a><a class="nav-day" href="../2026-12-11.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="apify.html"><small>다음 항목 →</small><span>Apify Mcp Server</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

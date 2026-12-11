@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonarqube · 2026-12-11 · 오늘의 buildwithclaude</title>
+<meta name="description" content="코드 품질·보안 문제를 SonarQube로 찾아 AI에게 알려 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-11.html">2026년 12월 11일 (금)</a></li><li class="sep">›</li><li aria-current="page">Sonarqube</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.11</span></div>
+    <h1>Sonarqube</h1>
+    <p class="hero-sub">코드 품질·보안 문제를 SonarQube로 찾아 AI에게 알려 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>SonarSource가 만든 SonarQube MCP 서버예요. <strong>SonarQube Cloud / Server</strong>에 연결해서 이슈·품질 게이트·지표를 조회하고, 코드를 바로 분석해 품질·보안 문제를 찾아요. buildwithclaude에는 Docker MCP 카탈로그(mcp/sonarqube) 항목으로 올라와 있어요.</p>
+<h4 class="sub">대표 도구 (Docker Hub 목록, 25개)</h4>
+<ul><li><code>search_sonar_issues_in_projects</code>: 프로젝트 이슈 검색</li><li><code>get_project_quality_gate_status</code>: 품질 게이트 상태</li><li><code>get_component_measures</code>: 커버리지·복잡도 같은 지표</li><li><code>analyze_code_snippet</code>: 코드 분석 (README에 앞으로 제거 예정이라고 적혀 있어요)</li></ul>
+<h4 class="sub">언제 쓰면 좋아요? (README 예시 프롬프트)</h4>
+<ul><li>기능 브랜치의 품질 게이트가 빨간불일 때 원인을 찾고 고치기</li><li>PR을 머지하거나 배포하기 전에 품질 문제 점검</li><li>기술 부채 중 먼저 고칠 이슈 고르기</li></ul>
+<h4 class="sub">설치</h4>
+<ul><li>buildwithclaude 표시(Docker MCP Toolkit): <code>docker mcp server enable mcp/sonarqube</code></li><li>Claude Code + SonarQube Cloud (README): <code>claude mcp add sonarqube --env SONARQUBE_TOKEN=$SONAR_TOKEN --env SONARQUBE_ORG=$SONAR_ORG -- docker run --init --pull=always -i --rm -e SONARQUBE_TOKEN -e SONARQUBE_ORG sonarsource/sonarqube-mcp</code></li><li>SonarQube Server는 <code>SONARQUBE_ORG</code> 대신 <code>SONARQUBE_URL</code>을 써요.</li></ul>
+<p>알아 둘 점: SonarQube 토큰이 필요해요. README는 토큰을 명령에 직접 쓰지 말고 환경변수로 넘기라고 해요(셸 기록에 남지 않게). 분석 언어에 JavaScript·TypeScript·HTML·CSS가 들어 있어요.</p>
+<p>토니 님 메모: 회사에서 SonarQube를 쓰고 있다면 Claude Code가 품질 게이트 실패 원인을 직접 조회하고 고치게 할 수 있어요.</p>
+    </div>
+    <div class="tags"><span class="tag">Docker pulls 1,915,983 (사이트 표기)</span><span class="tag">GitHub 스타: 확인 못함</span><span class="tag">사이트 표시: verified · claude-code 테스트</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-sonarqube" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://hub.docker.com/r/mcp/sonarqube" target="_blank" rel="noopener noreferrer">Docker Hub (mcp/sonarqube) ↗</a><a class="link-btn" href="https://github.com/SonarSource/sonarqube-mcp-server" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/sonarqube-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/sonarqube-1.png" alt="Sonarqube 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/sonarqube-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/sonarqube-2.png" alt="Sonarqube 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / Docker Hub mcp/sonarqube / SonarSource/sonarqube-mcp-server README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="apify.html"><small>← 이전 항목</small><span>Apify Mcp Server</span></a><a class="nav-day" href="../2026-12-11.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="windows-mcp.html"><small>다음 항목 →</small><span>Windows MCP</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-11",
+ "title": "오늘의 buildwithclaude",
+ "summary": "새로 소개하는 항목 6개 · 스킬 3 · MCP 서버 3 (플러그인 마켓플레이스는 새 항목 없음)",
+ "items": [
+  {
+   "slug": "web-design-guidelines",
+   "name": "web-design-guidelines",
+   "category": "skill",
+   "tagline": "내 UI 코드를 웹 인터페이스 가이드라인(100개 넘는 규칙)으로 점검해 주는 스킬",
+   "description": "Vercel이 만든 **Web Interface Guidelines** 규칙으로 UI 코드를 검토해서, 문제를 `파일:줄번호` 형식으로 짧게 알려 주는 스킬이에요. README에 따르면 접근성·성능·UX에 걸친 100개 넘는 규칙을 봐요.\n\n**동작 순서 (SKILL.md)**\n1. 스킬에 함께 들어 있는 규칙 파일 `references/command.md`를 읽어요(네트워크에서 받지 않아요).\n2. 지정한 파일(또는 패턴)을 읽어요. 지정이 없으면 어떤 파일인지 물어봐요.\n3. 모든 규칙에 비춰 보고, 파일별로 묶어 `file:line - 문제` 형식으로 출력해요.\n\n**이런 걸 잡아내요 (규칙 파일 예시)**\n- 접근성·포커스: 아이콘만 있는 버튼의 `aria-label`, 이미지 `alt`, 대체 없는 `outline: none` 금지, `:focus-visible` 사용\n- 폼: `autocomplete`·의미 있는 name, 붙여넣기 막지 않기, 오류는 필드 옆에 표시\n- 애니메이션·성능: `prefers-reduced-motion` 존중, `transition: all` 피하기, 50개 넘는 목록은 가상화, `<img>`에 width·height\n- 타이포·내비게이션: `...` 대신 `…`, 필터·탭 상태를 URL에 반영, 위험한 동작엔 확인 또는 되돌리기\n\n**언제 쓰면 좋아요?** “Review my UI”, “Check accessibility”, “Audit design”처럼 화면 코드 점검을 부탁할 때요(README).\n\n**설치 (README)**\n- `npx skills add vercel-labs/agent-skills`\n\n참고: buildwithclaude 상세 페이지는 저장소를 draculabo/antigravitymanager로 표시해요(설명 없음). 위 설명은 목록에 표시된 원본 vercel-labs/agent-skills 기준이에요. 규칙 예시가 React 문법(`onKeyDown`, `<Link>`)으로 적혀 있는 부분도 있어요.\n\n토니 님 메모: Vue/Quasar 화면 컴포넌트를 Claude Code에 넘겨 접근성·폼 점검을 맡기기 좋아 보여요. 대부분 HTML·CSS 수준 규칙이라 Vue 코드에도 적용해 볼 만해요.",
+   "tags": [
+    "설치 828 (사이트 표기)",
+    "GitHub ★ 27,494 (사이트 표기)",
+    "Vue 프론트엔드에 바로 쓸 만함"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/web-design-guidelines"
+    },
+    {
+     "label": "SKILL.md (GitHub)",
+     "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/web-design-guidelines-1.png",
+    "images/2026-12-11/web-design-guidelines-2.png",
+    "images/2026-12-11/web-design-guidelines-3.png"
+   ],
+   "source": "buildwithclaude 스킬 목록·상세 페이지 / vercel-labs/agent-skills README·SKILL.md·command.md"
+  },
+  {
+   "slug": "prisma-mongodb-upgrade",
+   "name": "prisma-mongodb-upgrade",
+   "category": "skill",
+   "tagline": "MongoDB를 쓰는 Prisma 프로젝트가 어떤 버전으로 가야 할지 알려 주는 스킬",
+   "description": "Prisma(데이터베이스를 코드로 다루는 ORM)를 **MongoDB**와 함께 v6으로 쓰는 프로젝트를 위한 결정·이전 가이드예요. Prisma 공식 저장소(prisma/skills)에 들어 있어요. 핵심은 “**Prisma 7에는 MongoDB 커넥터가 없다**”는 점이에요.\n\n**버전별 MongoDB 상황 (SKILL.md)**\n- Prisma v6: 완전 지원, 유지보수 라인\n- Prisma v7: MongoDB 커넥터 없음\n- Prisma 8: `@prisma/orm-mongo`로 Early Access(정식 전 단계). 후보판마다 바뀔 수 있음\n\n**판단 기준 (SKILL.md 결정표)**\n- 막는 요소가 없거나 새 프로젝트면 → Prisma 8로 이전(권장 경로)\n- 코드에 `$transaction`(여러 문서 트랜잭션)이 있으면 → 드라이버 세션으로 대체할 계획을 먼저 세우거나 v6 유지\n- 후보판 사이의 변경을 감당하기 어려우면 → Early Access가 끝날 때까지 v6 유지\n\n**이 스킬이 하지 않는 것**\n- MongoDB 프로젝트에 “Prisma 7로 올리라”고 하지 않아요.\n- 버전 문제를 SQL 데이터베이스로 갈아타는 방식으로 풀지 않아요.\n\n**언제 쓰면 좋아요?** MongoDB + Prisma 프로젝트에서 “Prisma 7로 업그레이드”, “Prisma 8 MongoDB” 같은 이야기가 나올 때 자동으로 쓰이도록 만들어졌어요.\n\n**설치 (사이트 표기)**\n- `npx skills add prisma/skills`\n\n알아 둘 점: Prisma 8 + MongoDB는 Node.js 22.18+, TypeScript 5.9+, MongoDB 8.0+가 필요하다고 적혀 있어요. 이전한 뒤에는 `prisma skills sync`로 받은 prisma-8 스킬을 따르라고 해요.\n\n토니 님 메모: 프론트엔드 작업과는 거리가 있어요. 사이드 프로젝트 백엔드에서 Prisma + MongoDB를 쓸 때만 참고하면 돼요.",
+   "tags": [
+    "설치 929 (사이트 표기)",
+    "Prisma 공식 저장소"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/prisma-mongodb-upgrade"
+    },
+    {
+     "label": "prisma/skills (GitHub)",
+     "url": "https://github.com/prisma/skills"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/prisma-mongodb-upgrade-1.png",
+    "images/2026-12-11/prisma-mongodb-upgrade-2.png"
+   ],
+   "source": "buildwithclaude 스킬 페이지 (prisma/skills SKILL.md 본문)"
+  },
+  {
+   "slug": "seedance-2-5-image-to-video",
+   "name": "seedance-2-5-image-to-video",
+   "category": "skill",
+   "tagline": "사진 한 장을 4~30초 영상으로 움직이게 하는 스킬 (RunComfy 유료 API)",
+   "description": "ByteDance의 영상 모델 **Seedance 2.5**로 정지 이미지 1장을 720p 영상(4~30초)으로 만들어 주는 스킬이에요. 말소리·효과음·음악도 같은 번에 만들 수 있어요. RunComfy 서비스의 CLI(`runcomfy run ...`)를 불러서 동작해요.\n\n**입력값 4개가 전부예요 (SKILL.md)**\n- `prompt`: 피사체와 카메라가 어떻게 움직일지 (필수)\n- `image`: 움직일 이미지의 공개 URL (필수)\n- `duration`: 4~30초, 기본 5초\n- `generate_audio`: 소리 생성, 기본 켜짐\n\n**언제 쓰면 좋아요? (SKILL.md)**\n- 제품 사진은 그대로 두고 움직임·빛만 더하고 싶을 때\n- 인물 사진 한 장으로 말하는 영상을 만들 때\n- 승인된 이미지 하나로 광고 변형을 여러 개 만들 때\n\n**준비물·설치 (SKILL.md)**\n1. `npm i -g @runcomfy/cli` 후 `runcomfy login` (CI에서는 `RUNCOMFY_TOKEN`)\n2. `npx skills add genmedia-labs/skills --skill seedance-2-5-image-to-video -g`\n\n**비용 (SKILL.md 표기)** 초당 $0.35 → 5초 $1.75, 10초 $3.50, 30초 $10.50. 초안은 480p($0.17/s)로 먼저 뽑아 보라고 권해요.\n\n**한계** 720p 고정, 화면 비율은 입력 이미지를 따라가요. 이미지 1장만 받고 seed가 없어 같은 결과를 다시 만들 수 없어요.\n\n토니 님 메모: 개발 작업용은 아니에요. 게임 홍보 영상이나 청첩장용 짧은 영상처럼 사진을 움직이게 하고 싶을 때 참고할 만해요(유료).",
+   "tags": [
+    "설치 930 (사이트 표기)",
+    "유료: 초당 $0.35 (SKILL.md 표기)"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/seedance-2-5-image-to-video"
+    },
+    {
+     "label": "GitHub (genmedia-labs/skills)",
+     "url": "https://github.com/genmedia-labs/skills/tree/main/seedance-2-5-image-to-video"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/seedance-2-5-image-to-video-1.png",
+    "images/2026-12-11/seedance-2-5-image-to-video-2.png"
+   ],
+   "source": "buildwithclaude 스킬 페이지 (genmedia-labs/skills SKILL.md 본문)"
+  },
+  {
+   "slug": "apify",
+   "name": "Apify Mcp Server",
+   "category": "mcp",
+   "tagline": "Apify Store의 수천 개 스크래퍼·크롤러를 AI가 찾아서 실행하게 해 주는 MCP 서버",
+   "description": "Apify 공식 MCP 서버예요. 웹 스크래핑·데이터 추출·브라우저 자동화를 하는 미리 만든 프로그램(**Actor**)들을 AI가 찾아서 실행하고 결과를 읽게 해 줘요. 사이트마다 MCP 서버를 따로 설치할 필요가 없다는 게 장점이에요.\n\n**AI가 쓰는 4단계 (README)**\n1. `search-actors`: 할 일에 맞는 Actor 찾기\n2. `fetch-actor-details`: 입력 형식·README·가격 확인\n3. `call-actor`: 실행(기본 30초, 최대 45초 기다림)\n4. `get-dataset-items`: 결과 데이터를 나눠 읽기\n\n**언제 쓰면 좋아요? (README 예시)**\n- 여러 서비스의 요금제를 검색해서 비교할 때\n- 문서 사이트를 크롤링해 마크다운으로 모을 때\n- 구글 지도·리뷰·SNS 게시물 데이터를 모을 때\n\n**설치**\n- buildwithclaude 표시: `claude mcp add --transport http apify-mcp-server https://mcp.apify.com/`\n- README: `claude mcp add apify \"https://mcp.apify.com\" -t http` (처음 쓸 때 Apify 로그인 창이 열려요)\n- 로컬 실행: `npx @apify/actors-mcp-server` (Node.js 22+, `APIFY_TOKEN` 필요)\n\n**비용·제한 (README)**\n- 연결은 무료, Actor 실행은 Apify 계정에 과금돼요(무료 플랜에 월 $5 사용량 포함).\n- `maxTotalChargeUsd`, `maxItems`로 한 번 실행의 비용 상한을 걸 수 있어요.\n- `search-actors` 등 일부 도구는 계정 없이도 쓸 수 있어요.\n\n토니 님 메모: 이전에 소개한 Firecrawl·Scrapling과 같은 웹 데이터 수집 쪽이지만, 사이트별로 만들어진 Actor를 골라 쓰는 방식이에요.",
+   "tags": [
+    "GitHub ★ 20,156 (사이트 표기)",
+    "사이트 표시: verified · claude-code 테스트",
+    "Apify 계정·과금"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/official-mcp-apify-mcp-server"
+    },
+    {
+     "label": "GitHub README",
+     "url": "https://github.com/apify/apify-mcp-server"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/apify-1.png",
+    "images/2026-12-11/apify-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / apify/apify-mcp-server README"
+  },
+  {
+   "slug": "sonarqube",
+   "name": "Sonarqube",
+   "category": "mcp",
+   "tagline": "코드 품질·보안 문제를 SonarQube로 찾아 AI에게 알려 주는 MCP 서버",
+   "description": "SonarSource가 만든 SonarQube MCP 서버예요. **SonarQube Cloud / Server**에 연결해서 이슈·품질 게이트·지표를 조회하고, 코드를 바로 분석해 품질·보안 문제를 찾아요. buildwithclaude에는 Docker MCP 카탈로그(mcp/sonarqube) 항목으로 올라와 있어요.\n\n**대표 도구 (Docker Hub 목록, 25개)**\n- `search_sonar_issues_in_projects`: 프로젝트 이슈 검색\n- `get_project_quality_gate_status`: 품질 게이트 상태\n- `get_component_measures`: 커버리지·복잡도 같은 지표\n- `analyze_code_snippet`: 코드 분석 (README에 앞으로 제거 예정이라고 적혀 있어요)\n\n**언제 쓰면 좋아요? (README 예시 프롬프트)**\n- 기능 브랜치의 품질 게이트가 빨간불일 때 원인을 찾고 고치기\n- PR을 머지하거나 배포하기 전에 품질 문제 점검\n- 기술 부채 중 먼저 고칠 이슈 고르기\n\n**설치**\n- buildwithclaude 표시(Docker MCP Toolkit): `docker mcp server enable mcp/sonarqube`\n- Claude Code + SonarQube Cloud (README): `claude mcp add sonarqube --env SONARQUBE_TOKEN=$SONAR_TOKEN --env SONARQUBE_ORG=$SONAR_ORG -- docker run --init --pull=always -i --rm -e SONARQUBE_TOKEN -e SONARQUBE_ORG sonarsource/sonarqube-mcp`\n- SonarQube Server는 `SONARQUBE_ORG` 대신 `SONARQUBE_URL`을 써요.\n\n알아 둘 점: SonarQube 토큰이 필요해요. README는 토큰을 명령에 직접 쓰지 말고 환경변수로 넘기라고 해요(셸 기록에 남지 않게). 분석 언어에 JavaScript·TypeScript·HTML·CSS가 들어 있어요.\n\n토니 님 메모: 회사에서 SonarQube를 쓰고 있다면 Claude Code가 품질 게이트 실패 원인을 직접 조회하고 고치게 할 수 있어요.",
+   "tags": [
+    "Docker pulls 1,915,983 (사이트 표기)",
+    "GitHub 스타: 확인 못함",
+    "사이트 표시: verified · claude-code 테스트"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/docker-sonarqube"
+    },
+    {
+     "label": "Docker Hub (mcp/sonarqube)",
+     "url": "https://hub.docker.com/r/mcp/sonarqube"
+    },
+    {
+     "label": "GitHub README",
+     "url": "https://github.com/SonarSource/sonarqube-mcp-server"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/sonarqube-1.png",
+    "images/2026-12-11/sonarqube-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / Docker Hub mcp/sonarqube / SonarSource/sonarqube-mcp-server README"
+  },
+  {
+   "slug": "windows-mcp",
+   "name": "Windows MCP",
+   "category": "mcp",
+   "tagline": "AI가 Windows 화면을 보고 클릭·입력·앱 실행까지 하게 해 주는 MCP 서버",
+   "description": "AI 에이전트와 **Windows 10/11**을 연결하는 오픈소스 MCP 서버예요. 파일 탐색, 앱 실행·창 조작, 마우스·키보드 입력, 화면 캡처를 할 수 있어요. README는 특정 비전 모델 없이 어떤 LLM으로도 쓸 수 있다고 설명해요.\n\n**도구 예시 (README)**\n- `Click`, `Type`, `Scroll`, `Shortcut`: 마우스·키보드 조작\n- `Screenshot`, `Snapshot`: 화면 상태 읽기 (브라우저 DOM 모드 지원)\n- `App`, `PowerShell`, `FileSystem`, `Clipboard`, `Process`, `Registry`\n\n**언제 쓰면 좋아요?**\n- API가 없는 Windows 데스크톱 앱을 AI로 조작하고 싶을 때\n- 폼 입력이나 여러 창을 오가는 반복 화면 작업을 맡길 때\n\n**설치 (README — buildwithclaude에는 설치 명령이 없어요)**\n- 준비물: Windows 10/11, Python 3.14+, uv\n- `claude mcp add --transport stdio windows-mcp -- uvx windows-mcp serve` (모든 프로젝트에서 쓰려면 `--scope user`)\n- 확인: `claude mcp list`, Claude Code 안에서 `/mcp`\n\n**주의 (README)**\n- 시스템 전체 권한으로 동작하고 되돌릴 수 없는 작업도 할 수 있어요. 쓰기 전에 SECURITY.md를 읽으라고 해요.\n- 첫 실행은 의존성 설치 때문에 Claude Code의 30초 시작 제한을 넘길 수 있어요(`MCP_TIMEOUT`을 늘리면 돼요).\n- 사용 데이터(텔레메트리)를 수집해요. 도구 인자와 출력은 수집하지 않는다고 적혀 있어요.\n\n토니 님 메모: Windows PC에서 Claude Code를 쓸 때만 해당돼요. 권한이 넓으니 테스트용 환경에서 먼저 써 보세요.",
+   "tags": [
+    "GitHub ★ 12,726 (사이트 표기)",
+    "사이트 표시: verified · claude-code 테스트",
+    "Windows 전용"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/official-mcp-windows-mcp"
+    },
+    {
+     "label": "GitHub README",
+     "url": "https://github.com/CursorTouch/Windows-MCP"
+    }
+   ],
+   "images": [
+    "images/2026-12-11/windows-mcp-1.png",
+    "images/2026-12-11/windows-mcp-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / CursorTouch/Windows-MCP README"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows MCP · 2026-12-11 · 오늘의 buildwithclaude</title>
+<meta name="description" content="AI가 Windows 화면을 보고 클릭·입력·앱 실행까지 하게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-11.html">2026년 12월 11일 (금)</a></li><li class="sep">›</li><li aria-current="page">Windows MCP</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.11</span></div>
+    <h1>Windows MCP</h1>
+    <p class="hero-sub">AI가 Windows 화면을 보고 클릭·입력·앱 실행까지 하게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>AI 에이전트와 <strong>Windows 10/11</strong>을 연결하는 오픈소스 MCP 서버예요. 파일 탐색, 앱 실행·창 조작, 마우스·키보드 입력, 화면 캡처를 할 수 있어요. README는 특정 비전 모델 없이 어떤 LLM으로도 쓸 수 있다고 설명해요.</p>
+<h4 class="sub">도구 예시 (README)</h4>
+<ul><li><code>Click</code>, <code>Type</code>, <code>Scroll</code>, <code>Shortcut</code>: 마우스·키보드 조작</li><li><code>Screenshot</code>, <code>Snapshot</code>: 화면 상태 읽기 (브라우저 DOM 모드 지원)</li><li><code>App</code>, <code>PowerShell</code>, <code>FileSystem</code>, <code>Clipboard</code>, <code>Process</code>, <code>Registry</code></li></ul>
+<h4 class="sub">언제 쓰면 좋아요?</h4>
+<ul><li>API가 없는 Windows 데스크톱 앱을 AI로 조작하고 싶을 때</li><li>폼 입력이나 여러 창을 오가는 반복 화면 작업을 맡길 때</li></ul>
+<h4 class="sub">설치 (README — buildwithclaude에는 설치 명령이 없어요)</h4>
+<ul><li>준비물: Windows 10/11, Python 3.14+, uv</li><li><code>claude mcp add --transport stdio windows-mcp -- uvx windows-mcp serve</code> (모든 프로젝트에서 쓰려면 <code>--scope user</code>)</li><li>확인: <code>claude mcp list</code>, Claude Code 안에서 <code>/mcp</code></li></ul>
+<h4 class="sub">주의 (README)</h4>
+<ul><li>시스템 전체 권한으로 동작하고 되돌릴 수 없는 작업도 할 수 있어요. 쓰기 전에 SECURITY.md를 읽으라고 해요.</li><li>첫 실행은 의존성 설치 때문에 Claude Code의 30초 시작 제한을 넘길 수 있어요(<code>MCP_TIMEOUT</code>을 늘리면 돼요).</li><li>사용 데이터(텔레메트리)를 수집해요. 도구 인자와 출력은 수집하지 않는다고 적혀 있어요.</li></ul>
+<p>토니 님 메모: Windows PC에서 Claude Code를 쓸 때만 해당돼요. 권한이 넓으니 테스트용 환경에서 먼저 써 보세요.</p>
+    </div>
+    <div class="tags"><span class="tag">GitHub ★ 12,726 (사이트 표기)</span><span class="tag">사이트 표시: verified · claude-code 테스트</span><span class="tag">Windows 전용</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/official-mcp-windows-mcp" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/CursorTouch/Windows-MCP" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/windows-mcp-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/windows-mcp-1.png" alt="Windows MCP 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/windows-mcp-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/windows-mcp-2.png" alt="Windows MCP 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / CursorTouch/Windows-MCP README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="sonarqube.html"><small>← 이전 항목</small><span>Sonarqube</span></a><a class="nav-day" href="../2026-12-11.html"><small>이 날짜</small><span>항목 목록</span></a><span></span></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

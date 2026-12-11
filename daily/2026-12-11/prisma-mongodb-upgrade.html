@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>prisma-mongodb-upgrade · 2026-12-11 · 오늘의 buildwithclaude</title>
+<meta name="description" content="MongoDB를 쓰는 Prisma 프로젝트가 어떤 버전으로 가야 할지 알려 주는 스킬">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-11.html">2026년 12월 11일 (금)</a></li><li class="sep">›</li><li aria-current="page">prisma-mongodb-upgrade</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.11</span></div>
+    <h1>prisma-mongodb-upgrade</h1>
+    <p class="hero-sub">MongoDB를 쓰는 Prisma 프로젝트가 어떤 버전으로 가야 할지 알려 주는 스킬</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p>Prisma(데이터베이스를 코드로 다루는 ORM)를 <strong>MongoDB</strong>와 함께 v6으로 쓰는 프로젝트를 위한 결정·이전 가이드예요. Prisma 공식 저장소(prisma/skills)에 들어 있어요. 핵심은 “<strong>Prisma 7에는 MongoDB 커넥터가 없다</strong>”는 점이에요.</p>
+<h4 class="sub">버전별 MongoDB 상황 (SKILL.md)</h4>
+<ul><li>Prisma v6: 완전 지원, 유지보수 라인</li><li>Prisma v7: MongoDB 커넥터 없음</li><li>Prisma 8: <code>@prisma/orm-mongo</code>로 Early Access(정식 전 단계). 후보판마다 바뀔 수 있음</li></ul>
+<h4 class="sub">판단 기준 (SKILL.md 결정표)</h4>
+<ul><li>막는 요소가 없거나 새 프로젝트면 → Prisma 8로 이전(권장 경로)</li><li>코드에 <code>$transaction</code>(여러 문서 트랜잭션)이 있으면 → 드라이버 세션으로 대체할 계획을 먼저 세우거나 v6 유지</li><li>후보판 사이의 변경을 감당하기 어려우면 → Early Access가 끝날 때까지 v6 유지</li></ul>
+<h4 class="sub">이 스킬이 하지 않는 것</h4>
+<ul><li>MongoDB 프로젝트에 “Prisma 7로 올리라”고 하지 않아요.</li><li>버전 문제를 SQL 데이터베이스로 갈아타는 방식으로 풀지 않아요.</li></ul>
+<p><strong>언제 쓰면 좋아요?</strong> MongoDB + Prisma 프로젝트에서 “Prisma 7로 업그레이드”, “Prisma 8 MongoDB” 같은 이야기가 나올 때 자동으로 쓰이도록 만들어졌어요.</p>
+<h4 class="sub">설치 (사이트 표기)</h4>
+<ul><li><code>npx skills add prisma/skills</code></li></ul>
+<p>알아 둘 점: Prisma 8 + MongoDB는 Node.js 22.18+, TypeScript 5.9+, MongoDB 8.0+가 필요하다고 적혀 있어요. 이전한 뒤에는 <code>prisma skills sync</code>로 받은 prisma-8 스킬을 따르라고 해요.</p>
+<p>토니 님 메모: 프론트엔드 작업과는 거리가 있어요. 사이드 프로젝트 백엔드에서 Prisma + MongoDB를 쓸 때만 참고하면 돼요.</p>
+    </div>
+    <div class="tags"><span class="tag">설치 929 (사이트 표기)</span><span class="tag">Prisma 공식 저장소</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/prisma-mongodb-upgrade" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://github.com/prisma/skills" target="_blank" rel="noopener noreferrer">prisma/skills (GitHub) ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/prisma-mongodb-upgrade-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/prisma-mongodb-upgrade-1.png" alt="prisma-mongodb-upgrade 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-11/prisma-mongodb-upgrade-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-11/prisma-mongodb-upgrade-2.png" alt="prisma-mongodb-upgrade 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 (prisma/skills SKILL.md 본문)</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="web-design-guidelines.html"><small>← 이전 항목</small><span>web-design-guidelines</span></a><a class="nav-day" href="../2026-12-11.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="seedance-2-5-image-to-video.html"><small>다음 항목 →</small><span>seedance-2-5-image-to-video</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>
