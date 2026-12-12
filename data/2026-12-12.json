@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-12",
+ "title": "오늘의 buildwithclaude",
+ "summary": "새로 소개하는 항목 6개 · 스킬 3 · MCP 서버 3 (플러그인 마켓플레이스는 새 항목 없음)",
+ "items": [
+  {
+   "slug": "vercel-react-best-practices",
+   "name": "vercel-react-best-practices",
+   "category": "skill",
+   "tagline": "Vercel 엔지니어링의 React·Next.js 성능 규칙 70개를 Claude가 참고하게 해 주는 스킬",
+   "description": "React·Next.js 코드를 **작성·리뷰·리팩터링**할 때 Claude가 참고하는 성능 최적화 가이드예요. Vercel이 관리하고, 8개 분류 70개 규칙이 영향이 큰 순서로 정리돼 있어요.\n\n**우선순위별 분류 (SKILL.md)**\n1. 요청 폭포(Waterfall) 없애기 `async-` — CRITICAL\n2. 번들 크기 줄이기 `bundle-` — CRITICAL\n3. 서버 쪽 성능 `server-` — HIGH\n4. 클라이언트 데이터 요청 `client-` — MEDIUM-HIGH\n5. 리렌더 줄이기 `rerender-` · 6. 렌더링 성능 `rendering-` — MEDIUM\n7. JavaScript 성능 `js-` — LOW-MEDIUM · 8. 고급 패턴 `advanced-` — LOW\n\n**규칙 예시**\n- `async-parallel`: 서로 무관한 작업은 `Promise.all()`로\n- `bundle-barrel-imports`: 묶음(barrel) 파일 대신 직접 import\n- `js-set-map-lookups`: 반복 조회는 Set/Map으로\n- `rendering-content-visibility`: 긴 목록에 content-visibility\n\n각 규칙 파일(`rules/*.md`)에는 왜 중요한지, 잘못된 코드와 올바른 코드 예시가 들어 있어요. 전체를 펼친 문서는 `AGENTS.md`예요.\n\n**언제 쓰면 좋아요?** 새 React 컴포넌트·Next.js 페이지 작성, 데이터 요청 구현, 성능 리뷰, 번들 크기·로딩 시간 최적화를 할 때요.\n\n**설치 (사이트 표기)**\n- `npx skills add vercel-labs/agent-skills`\n\n토니 님 메모: useState·Suspense 같은 규칙은 React 전용이지만, async·bundle·js 분류 규칙은 Vue/TypeScript 코드에도 그대로 참고할 만해요.",
+   "tags": [
+    "설치 834 (사이트 표기)",
+    "GitHub ★ 27,494 (사이트 표기)",
+    "프론트엔드 성능"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/vercel-react-best-practices"
+    },
+    {
+     "label": "GitHub vercel-labs/agent-skills",
+     "url": "https://github.com/vercel-labs/agent-skills"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/vercel-react-best-practices-1.png",
+    "images/2026-12-12/vercel-react-best-practices-2.png"
+   ],
+   "source": "buildwithclaude 스킬 페이지 (vercel-labs/agent-skills SKILL.md)"
+  },
+  {
+   "slug": "convex-performance-audit",
+   "name": "convex-performance-audit",
+   "category": "skill",
+   "tagline": "Convex 백엔드가 느릴 때 원인을 한 종류씩 찾아 고치는 스킬",
+   "description": "**Convex**(실시간 백엔드 서비스)로 만든 앱의 읽기 양, 구독, 쓰기 충돌(OCC), 함수 한도 문제를 진단하고 고치는 스킬이에요. “한 번에 한 가지 문제 유형씩”이 원칙이에요.\n\n**동작 순서 (SKILL.md)**\n1. 신호 모으기: `npx convex insights --details`를 실행하거나, 신호가 없으면 코드를 직접 점검해요.\n2. 문제 유형에 맞는 참고 문서를 읽어요 — 읽기 많음 `hot-path-rules.md`, OCC 충돌 `occ-conflicts.md`, 구독 많음 `subscription-cost.md`, 시간 초과·큰 트랜잭션 `function-budget.md`.\n3. 고칠 범위가 크면(요약 테이블 도입, 문서 분할 등) 수정 전에 선택지를 먼저 보여 줘요.\n\n**가드레일**\n- 규모가 작으면 더 단순한 코드를 우선해요.\n- 측정된 신호 없이 큰 구조 변경을 권하지 않아요.\n\n**이럴 땐 안 써요:** 처음 Convex 설정·인증 설정, 성능 목표 없는 스키마 마이그레이션, 눈에 보이는 문제 없는 작은 최적화.\n\n**설치 (사이트 표기)**\n- `npx skills add get-convex/agent-skills`\n\n토니 님 메모: Convex를 쓰는 프로젝트에서만 의미가 있어요. 개인 웹게임에 실시간 백엔드를 붙일 때 참고해 볼 만해요.",
+   "tags": [
+    "설치 827 (사이트 표기)",
+    "Convex 공식 저장소"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/convex-performance-audit"
+    },
+    {
+     "label": "GitHub get-convex/agent-skills",
+     "url": "https://github.com/get-convex/agent-skills"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/convex-performance-audit-1.png",
+    "images/2026-12-12/convex-performance-audit-2.png"
+   ],
+   "source": "buildwithclaude 스킬 페이지 (get-convex/agent-skills SKILL.md)"
+  },
+  {
+   "slug": "style-sampling",
+   "name": "style-sampling",
+   "category": "skill",
+   "tagline": "검증된 영상 스타일 템플릿으로 ‘내 주제의 새 에피소드’를 만드는 스킬",
+   "description": "HeyGen의 **HyperFrames** 영상 도구에서, 정해진 스타일 템플릿(구성·속도·그래픽·사운드)에 내 주제와 내 목소리(일부 템플릿은 얼굴까지)를 얹어 새 영상을 만드는 스킬이에요.\n\n**템플릿 5종 (SKILL.md)**\n- Collage Explainer — 미국 정책·역사 해설 (목소리)\n- Finance Explainer — 중국어 진행자 경제 해설 (목소리+얼굴)\n- Animated Science Explainer — 그림 과학 해설 (목소리)\n- 3D Brand Explainer — 3D 브랜드 해설 (목소리)\n- 3D True Crime — 어두운 3D 사건 재구성 (목소리)\n\n**흐름**\n1. 템플릿을 고르고 `npx hyperframes auth status`로 로그인·요금제를 확인해요.\n2. `npx hyperframes templates pull`로 템플릿을 받아요.\n3. REMIX.md 절차대로 스토리보드 → 초안 → 영상을 만들어요. 스토리보드와 초안은 사람이 확인해요.\n\n**알아 둘 점**\n- 스타일 템플릿은 **HyperFrames Pro**(유료) 기능이에요.\n- 원작 크리에이터의 얼굴·목소리·영상·로고·쇼 이름은 쓰지 않는다고 적혀 있어요.\n\n**설치 (사이트 표기)**\n- `npx skills add heygen-com/hyperframes`",
+   "tags": [
+    "설치 946 (사이트 표기)",
+    "영상 제작",
+    "유료(Pro) 기능"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude 스킬 페이지",
+     "url": "https://buildwithclaude.com/skill/style-sampling"
+    },
+    {
+     "label": "GitHub heygen-com/hyperframes",
+     "url": "https://github.com/heygen-com/hyperframes"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/style-sampling-1.png"
+   ],
+   "source": "buildwithclaude 스킬 페이지 (heygen-com/hyperframes SKILL.md)"
+  },
+  {
+   "slug": "grafana",
+   "name": "Grafana",
+   "category": "mcp",
+   "tagline": "Claude가 Grafana 대시보드·쿼리·알림·인시던트를 다루게 해 주는 MCP 서버",
+   "description": "모니터링 도구 **Grafana**에 연결해서, Claude가 대시보드 검색·요약·수정, 데이터소스 쿼리(Prometheus, Loki, SQL, CloudWatch 등), 알림(Alerting), 인시던트, OnCall 같은 기능을 쓸 수 있게 해 주는 MCP 서버예요. 로컬 Grafana와 Grafana Cloud 둘 다 돼요(README).\n\n**준비물 (README)**\n1. Grafana에서 서비스 계정을 만들고 필요한 권한을 줘요.\n2. 토큰을 만들어 `GRAFANA_SERVICE_ACCOUNT_TOKEN`으로 넘겨요(예전 `GRAFANA_API_KEY`는 앞으로 없어질 예정).\n\n**context 절약 기능 (README)**\n- 큰 대시보드 JSON 전체 대신 요약(summary)이나 JSONPath로 일부만 가져오기\n- 전체 JSON 대신 patch로 바꿀 부분만 수정\n- Notebooks, Run Panel Query 도구는 기본으로 꺼져 있어요.\n\n**설치 (buildwithclaude 페이지)**\n- `docker mcp server enable mcp/grafana` (Docker Desktop + MCP Toolkit 필요)\n\n토니 님 메모: 회사에서 Datadog으로 모니터링해 오셨다면, 같은 종류의 일을 Grafana 쪽에서 Claude에게 맡기는 도구라고 보면 돼요.",
+   "tags": [
+    "Docker pulls 1,295,874 (사이트 표기)",
+    "GitHub ★ 확인 못함",
+    "모니터링"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/docker-grafana"
+    },
+    {
+     "label": "GitHub grafana/mcp-grafana",
+     "url": "https://github.com/grafana/mcp-grafana"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/grafana-1.png",
+    "images/2026-12-12/grafana-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / grafana/mcp-grafana README"
+  },
+  {
+   "slug": "puppeteer",
+   "name": "Puppeteer",
+   "category": "mcp",
+   "tagline": "Claude가 진짜 브라우저를 열어 클릭·입력·스크린샷을 하게 해 주는 MCP 서버",
+   "description": "Puppeteer(크롬 자동화 라이브러리)로 웹페이지 이동, 클릭, 입력, 스크린샷, 자바스크립트 실행을 할 수 있게 해 주는 MCP 서버예요. 브라우저 콘솔 로그(`console://logs`)와 찍은 스크린샷도 읽을 수 있어요.\n\n**도구 (README)**\n- `puppeteer_navigate` URL로 이동\n- `puppeteer_screenshot` 페이지 전체나 특정 요소 캡처\n- `puppeteer_click` · `puppeteer_hover` CSS 선택자로 클릭·호버\n- `puppeteer_fill` · `puppeteer_select` 입력칸 채우기, select 고르기\n- `puppeteer_evaluate` 브라우저에서 JS 실행\n\n**주의 (README)**\n- 내 컴퓨터에서 브라우저를 돌리므로 로컬 파일과 내부망 주소에 접근할 수 있어요. 민감한 데이터가 노출되지 않게 조심하라고 해요.\n- `--no-sandbox` 같은 위험한 실행 옵션은 `allowDangerous`를 켜야만 써져요.\n- Docker 방식은 헤드리스 Chromium, npx 방식은 실제 브라우저 창을 띄워요.\n\n**설치 (buildwithclaude 페이지)**\n- `docker mcp server enable mcp/puppeteer`\n\n참고: README는 MCP 공식 servers-archived(보관) 저장소에 있어요. 이전에 소개한 Playwright MCP와 하는 일이 비슷해요.\n\n토니 님 메모: Vue 화면을 띄워 스크린샷·콘솔 오류를 Claude가 직접 확인하게 할 때 쓸 수 있어요.",
+   "tags": [
+    "Docker pulls 390,476 (사이트 표기)",
+    "GitHub ★ 확인 못함",
+    "브라우저 자동화"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/docker-puppeteer"
+    },
+    {
+     "label": "GitHub README (servers-archived)",
+     "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/puppeteer-1.png",
+    "images/2026-12-12/puppeteer-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / modelcontextprotocol/servers-archived puppeteer README"
+  },
+  {
+   "slug": "sequentialthinking",
+   "name": "Sequentialthinking",
+   "category": "mcp",
+   "tagline": "복잡한 문제를 ‘생각 단계’로 나누고, 고치고, 갈래를 칠 수 있게 해 주는 MCP 서버",
+   "description": "도구는 `sequentialthinking` 하나예요. Claude가 이 도구를 여러 번 호출하면서 생각을 한 단계씩 기록하고, 앞 단계를 고치거나(`isRevision`) 다른 갈래로 나눠(`branchFromThought`) 볼 수 있어요. 총 단계 수도 도중에 늘리거나 줄일 수 있어요.\n\n**이럴 때 좋아요 (README)**\n- 복잡한 문제를 단계로 쪼갤 때\n- 고칠 여지를 두고 계획·설계할 때\n- 처음엔 범위가 분명하지 않은 문제\n\n**예시 프롬프트 (README)**\n- “이 배포가 운영에서만 실패하는 이유를 단계별로 디버깅해 줘”\n- “PostgreSQL 14→16 마이그레이션 계획을 세우고, 다운타임이 5분을 넘으면 계획을 고쳐 줘”\n\n직접 부르는 도구가 아니라, MCP 지원 앱에 연결해 두고 “단계별로 생각해 줘”라고 부탁하면 모델이 알아서 호출해요. 잘 붙었는지는 도구 목록에 `sequentialthinking`이 보이는지, 여러 번 호출되는지로 확인해요.\n\n**설치**\n- buildwithclaude 페이지: `docker mcp server enable mcp/sequentialthinking`\n- README의 npx 방식(Node.js 24 이상): `npx -y @modelcontextprotocol/server-sequential-thinking`",
+   "tags": [
+    "Docker pulls 460,912 (사이트 표기)",
+    "GitHub ★ 확인 못함",
+    "추론 보조"
+   ],
+   "links": [
+    {
+     "label": "buildwithclaude MCP 페이지",
+     "url": "https://buildwithclaude.com/mcp-server/docker-sequentialthinking"
+    },
+    {
+     "label": "GitHub README",
+     "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+    }
+   ],
+   "images": [
+    "images/2026-12-12/sequentialthinking-1.png",
+    "images/2026-12-12/sequentialthinking-2.png"
+   ],
+   "source": "buildwithclaude MCP 페이지 / modelcontextprotocol/servers sequentialthinking README"
+  }
+ ]
+}

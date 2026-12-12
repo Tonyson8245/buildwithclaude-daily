@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequentialthinking · 2026-12-12 · 오늘의 buildwithclaude</title>
+<meta name="description" content="복잡한 문제를 ‘생각 단계’로 나누고, 고치고, 갈래를 칠 수 있게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-12.html">2026년 12월 12일 (토)</a></li><li class="sep">›</li><li aria-current="page">Sequentialthinking</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.12</span></div>
+    <h1>Sequentialthinking</h1>
+    <p class="hero-sub">복잡한 문제를 ‘생각 단계’로 나누고, 고치고, 갈래를 칠 수 있게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>도구는 <code>sequentialthinking</code> 하나예요. Claude가 이 도구를 여러 번 호출하면서 생각을 한 단계씩 기록하고, 앞 단계를 고치거나(<code>isRevision</code>) 다른 갈래로 나눠(<code>branchFromThought</code>) 볼 수 있어요. 총 단계 수도 도중에 늘리거나 줄일 수 있어요.</p>
+<h4 class="sub">이럴 때 좋아요 (README)</h4>
+<ul><li>복잡한 문제를 단계로 쪼갤 때</li><li>고칠 여지를 두고 계획·설계할 때</li><li>처음엔 범위가 분명하지 않은 문제</li></ul>
+<h4 class="sub">예시 프롬프트 (README)</h4>
+<ul><li>“이 배포가 운영에서만 실패하는 이유를 단계별로 디버깅해 줘”</li><li>“PostgreSQL 14→16 마이그레이션 계획을 세우고, 다운타임이 5분을 넘으면 계획을 고쳐 줘”</li></ul>
+<p>직접 부르는 도구가 아니라, MCP 지원 앱에 연결해 두고 “단계별로 생각해 줘”라고 부탁하면 모델이 알아서 호출해요. 잘 붙었는지는 도구 목록에 <code>sequentialthinking</code>이 보이는지, 여러 번 호출되는지로 확인해요.</p>
+<h4 class="sub">설치</h4>
+<ul><li>buildwithclaude 페이지: <code>docker mcp server enable mcp/sequentialthinking</code></li><li>README의 npx 방식(Node.js 24 이상): <code>npx -y @modelcontextprotocol/server-sequential-thinking</code></li></ul>
+    </div>
+    <div class="tags"><span class="tag">Docker pulls 460,912 (사이트 표기)</span><span class="tag">GitHub ★ 확인 못함</span><span class="tag">추론 보조</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-sequentialthinking" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking" target="_blank" rel="noopener noreferrer">GitHub README ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/sequentialthinking-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/sequentialthinking-1.png" alt="Sequentialthinking 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/sequentialthinking-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/sequentialthinking-2.png" alt="Sequentialthinking 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / modelcontextprotocol/servers sequentialthinking README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="puppeteer.html"><small>← 이전 항목</small><span>Puppeteer</span></a><a class="nav-day" href="../2026-12-12.html"><small>이 날짜</small><span>항목 목록</span></a><span></span></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

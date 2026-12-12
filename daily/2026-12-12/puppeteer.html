@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puppeteer · 2026-12-12 · 오늘의 buildwithclaude</title>
+<meta name="description" content="Claude가 진짜 브라우저를 열어 클릭·입력·스크린샷을 하게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-12.html">2026년 12월 12일 (토)</a></li><li class="sep">›</li><li aria-current="page">Puppeteer</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.12</span></div>
+    <h1>Puppeteer</h1>
+    <p class="hero-sub">Claude가 진짜 브라우저를 열어 클릭·입력·스크린샷을 하게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>Puppeteer(크롬 자동화 라이브러리)로 웹페이지 이동, 클릭, 입력, 스크린샷, 자바스크립트 실행을 할 수 있게 해 주는 MCP 서버예요. 브라우저 콘솔 로그(<code>console://logs</code>)와 찍은 스크린샷도 읽을 수 있어요.</p>
+<h4 class="sub">도구 (README)</h4>
+<ul><li><code>puppeteer_navigate</code> URL로 이동</li><li><code>puppeteer_screenshot</code> 페이지 전체나 특정 요소 캡처</li><li><code>puppeteer_click</code> · <code>puppeteer_hover</code> CSS 선택자로 클릭·호버</li><li><code>puppeteer_fill</code> · <code>puppeteer_select</code> 입력칸 채우기, select 고르기</li><li><code>puppeteer_evaluate</code> 브라우저에서 JS 실행</li></ul>
+<h4 class="sub">주의 (README)</h4>
+<ul><li>내 컴퓨터에서 브라우저를 돌리므로 로컬 파일과 내부망 주소에 접근할 수 있어요. 민감한 데이터가 노출되지 않게 조심하라고 해요.</li><li><code>--no-sandbox</code> 같은 위험한 실행 옵션은 <code>allowDangerous</code>를 켜야만 써져요.</li><li>Docker 방식은 헤드리스 Chromium, npx 방식은 실제 브라우저 창을 띄워요.</li></ul>
+<h4 class="sub">설치 (buildwithclaude 페이지)</h4>
+<ul><li><code>docker mcp server enable mcp/puppeteer</code></li></ul>
+<p>참고: README는 MCP 공식 servers-archived(보관) 저장소에 있어요. 이전에 소개한 Playwright MCP와 하는 일이 비슷해요.</p>
+<p>토니 님 메모: Vue 화면을 띄워 스크린샷·콘솔 오류를 Claude가 직접 확인하게 할 때 쓸 수 있어요.</p>
+    </div>
+    <div class="tags"><span class="tag">Docker pulls 390,476 (사이트 표기)</span><span class="tag">GitHub ★ 확인 못함</span><span class="tag">브라우저 자동화</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-puppeteer" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer" target="_blank" rel="noopener noreferrer">GitHub README (servers-archived) ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/puppeteer-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/puppeteer-1.png" alt="Puppeteer 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/puppeteer-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/puppeteer-2.png" alt="Puppeteer 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / modelcontextprotocol/servers-archived puppeteer README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="grafana.html"><small>← 이전 항목</small><span>Grafana</span></a><a class="nav-day" href="../2026-12-12.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="sequentialthinking.html"><small>다음 항목 →</small><span>Sequentialthinking</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

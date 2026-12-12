@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>convex-performance-audit · 2026-12-12 · 오늘의 buildwithclaude</title>
+<meta name="description" content="Convex 백엔드가 느릴 때 원인을 한 종류씩 찾아 고치는 스킬">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-12.html">2026년 12월 12일 (토)</a></li><li class="sep">›</li><li aria-current="page">convex-performance-audit</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.12</span></div>
+    <h1>convex-performance-audit</h1>
+    <p class="hero-sub">Convex 백엔드가 느릴 때 원인을 한 종류씩 찾아 고치는 스킬</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p><strong>Convex</strong>(실시간 백엔드 서비스)로 만든 앱의 읽기 양, 구독, 쓰기 충돌(OCC), 함수 한도 문제를 진단하고 고치는 스킬이에요. “한 번에 한 가지 문제 유형씩”이 원칙이에요.</p>
+<h4 class="sub">동작 순서 (SKILL.md)</h4>
+<ol><li>신호 모으기: <code>npx convex insights --details</code>를 실행하거나, 신호가 없으면 코드를 직접 점검해요.</li><li>문제 유형에 맞는 참고 문서를 읽어요 — 읽기 많음 <code>hot-path-rules.md</code>, OCC 충돌 <code>occ-conflicts.md</code>, 구독 많음 <code>subscription-cost.md</code>, 시간 초과·큰 트랜잭션 <code>function-budget.md</code>.</li><li>고칠 범위가 크면(요약 테이블 도입, 문서 분할 등) 수정 전에 선택지를 먼저 보여 줘요.</li></ol>
+<h4 class="sub">가드레일</h4>
+<ul><li>규모가 작으면 더 단순한 코드를 우선해요.</li><li>측정된 신호 없이 큰 구조 변경을 권하지 않아요.</li></ul>
+<p><strong>이럴 땐 안 써요:</strong> 처음 Convex 설정·인증 설정, 성능 목표 없는 스키마 마이그레이션, 눈에 보이는 문제 없는 작은 최적화.</p>
+<h4 class="sub">설치 (사이트 표기)</h4>
+<ul><li><code>npx skills add get-convex/agent-skills</code></li></ul>
+<p>토니 님 메모: Convex를 쓰는 프로젝트에서만 의미가 있어요. 개인 웹게임에 실시간 백엔드를 붙일 때 참고해 볼 만해요.</p>
+    </div>
+    <div class="tags"><span class="tag">설치 827 (사이트 표기)</span><span class="tag">Convex 공식 저장소</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/convex-performance-audit" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://github.com/get-convex/agent-skills" target="_blank" rel="noopener noreferrer">GitHub get-convex/agent-skills ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/convex-performance-audit-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/convex-performance-audit-1.png" alt="convex-performance-audit 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/convex-performance-audit-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/convex-performance-audit-2.png" alt="convex-performance-audit 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 (get-convex/agent-skills SKILL.md)</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="vercel-react-best-practices.html"><small>← 이전 항목</small><span>vercel-react-best-practices</span></a><a class="nav-day" href="../2026-12-12.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="style-sampling.html"><small>다음 항목 →</small><span>style-sampling</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vercel-react-best-practices · 2026-12-12 · 오늘의 buildwithclaude</title>
+<meta name="description" content="Vercel 엔지니어링의 React·Next.js 성능 규칙 70개를 Claude가 참고하게 해 주는 스킬">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#3B4CCA">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-12.html">2026년 12월 12일 (토)</a></li><li class="sep">›</li><li aria-current="page">vercel-react-best-practices</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">스킬</span><span class="hero-date">2026.12.12</span></div>
+    <h1>vercel-react-best-practices</h1>
+    <p class="hero-sub">Vercel 엔지니어링의 React·Next.js 성능 규칙 70개를 Claude가 참고하게 해 주는 스킬</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#3B4CCA;--cl:#EAECFB">
+    <div class="item-body">
+<p>React·Next.js 코드를 <strong>작성·리뷰·리팩터링</strong>할 때 Claude가 참고하는 성능 최적화 가이드예요. Vercel이 관리하고, 8개 분류 70개 규칙이 영향이 큰 순서로 정리돼 있어요.</p>
+<h4 class="sub">우선순위별 분류 (SKILL.md)</h4>
+<ol><li>요청 폭포(Waterfall) 없애기 <code>async-</code> — CRITICAL</li><li>번들 크기 줄이기 <code>bundle-</code> — CRITICAL</li><li>서버 쪽 성능 <code>server-</code> — HIGH</li><li>클라이언트 데이터 요청 <code>client-</code> — MEDIUM-HIGH</li><li>리렌더 줄이기 <code>rerender-</code> · 6. 렌더링 성능 <code>rendering-</code> — MEDIUM</li><li>JavaScript 성능 <code>js-</code> — LOW-MEDIUM · 8. 고급 패턴 <code>advanced-</code> — LOW</li></ol>
+<h4 class="sub">규칙 예시</h4>
+<ul><li><code>async-parallel</code>: 서로 무관한 작업은 <code>Promise.all()</code>로</li><li><code>bundle-barrel-imports</code>: 묶음(barrel) 파일 대신 직접 import</li><li><code>js-set-map-lookups</code>: 반복 조회는 Set/Map으로</li><li><code>rendering-content-visibility</code>: 긴 목록에 content-visibility</li></ul>
+<p>각 규칙 파일(<code>rules/*.md</code>)에는 왜 중요한지, 잘못된 코드와 올바른 코드 예시가 들어 있어요. 전체를 펼친 문서는 <code>AGENTS.md</code>예요.</p>
+<p><strong>언제 쓰면 좋아요?</strong> 새 React 컴포넌트·Next.js 페이지 작성, 데이터 요청 구현, 성능 리뷰, 번들 크기·로딩 시간 최적화를 할 때요.</p>
+<h4 class="sub">설치 (사이트 표기)</h4>
+<ul><li><code>npx skills add vercel-labs/agent-skills</code></li></ul>
+<p>토니 님 메모: useState·Suspense 같은 규칙은 React 전용이지만, async·bundle·js 분류 규칙은 Vue/TypeScript 코드에도 그대로 참고할 만해요.</p>
+    </div>
+    <div class="tags"><span class="tag">설치 834 (사이트 표기)</span><span class="tag">GitHub ★ 27,494 (사이트 표기)</span><span class="tag">프론트엔드 성능</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/skill/vercel-react-best-practices" target="_blank" rel="noopener noreferrer">buildwithclaude 스킬 페이지 ↗</a><a class="link-btn" href="https://github.com/vercel-labs/agent-skills" target="_blank" rel="noopener noreferrer">GitHub vercel-labs/agent-skills ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/vercel-react-best-practices-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/vercel-react-best-practices-1.png" alt="vercel-react-best-practices 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/vercel-react-best-practices-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/vercel-react-best-practices-2.png" alt="vercel-react-best-practices 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude 스킬 페이지 (vercel-labs/agent-skills SKILL.md)</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><span></span><a class="nav-day" href="../2026-12-12.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="convex-performance-audit.html"><small>다음 항목 →</small><span>convex-performance-audit</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grafana · 2026-12-12 · 오늘의 buildwithclaude</title>
+<meta name="description" content="Claude가 Grafana 대시보드·쿼리·알림·인시던트를 다루게 해 주는 MCP 서버">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="hero hero-detail" style="--c:#0E9F8E">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="현재 위치"><ol><li><a href="../../index.html">목록</a></li><li class="sep">›</li><li><a href="../2026-12-12.html">2026년 12월 12일 (토)</a></li><li class="sep">›</li><li aria-current="page">Grafana</li></ol></nav>
+    <div class="detail-badges"><span class="badge badge-on-hero">MCP 서버</span><span class="hero-date">2026.12.12</span></div>
+    <h1>Grafana</h1>
+    <p class="hero-sub">Claude가 Grafana 대시보드·쿼리·알림·인시던트를 다루게 해 주는 MCP 서버</p>
+  </div>
+</header>
+<main class="container">
+  <article class="item detail" style="--c:#0E9F8E;--cl:#E1F5F2">
+    <div class="item-body">
+<p>모니터링 도구 <strong>Grafana</strong>에 연결해서, Claude가 대시보드 검색·요약·수정, 데이터소스 쿼리(Prometheus, Loki, SQL, CloudWatch 등), 알림(Alerting), 인시던트, OnCall 같은 기능을 쓸 수 있게 해 주는 MCP 서버예요. 로컬 Grafana와 Grafana Cloud 둘 다 돼요(README).</p>
+<h4 class="sub">준비물 (README)</h4>
+<ol><li>Grafana에서 서비스 계정을 만들고 필요한 권한을 줘요.</li><li>토큰을 만들어 <code>GRAFANA_SERVICE_ACCOUNT_TOKEN</code>으로 넘겨요(예전 <code>GRAFANA_API_KEY</code>는 앞으로 없어질 예정).</li></ol>
+<h4 class="sub">context 절약 기능 (README)</h4>
+<ul><li>큰 대시보드 JSON 전체 대신 요약(summary)이나 JSONPath로 일부만 가져오기</li><li>전체 JSON 대신 patch로 바꿀 부분만 수정</li><li>Notebooks, Run Panel Query 도구는 기본으로 꺼져 있어요.</li></ul>
+<h4 class="sub">설치 (buildwithclaude 페이지)</h4>
+<ul><li><code>docker mcp server enable mcp/grafana</code> (Docker Desktop + MCP Toolkit 필요)</li></ul>
+<p>토니 님 메모: 회사에서 Datadog으로 모니터링해 오셨다면, 같은 종류의 일을 Grafana 쪽에서 Claude에게 맡기는 도구라고 보면 돼요.</p>
+    </div>
+    <div class="tags"><span class="tag">Docker pulls 1,295,874 (사이트 표기)</span><span class="tag">GitHub ★ 확인 못함</span><span class="tag">모니터링</span></div>
+      <div class="links"><span class="links-label">링크</span><a class="link-btn" href="https://buildwithclaude.com/mcp-server/docker-grafana" target="_blank" rel="noopener noreferrer">buildwithclaude MCP 페이지 ↗</a><a class="link-btn" href="https://github.com/grafana/mcp-grafana" target="_blank" rel="noopener noreferrer">GitHub grafana/mcp-grafana ↗</a></div>
+    <h2 class="imgs-title">설명 이미지</h2>
+    <div class="gallery gallery-2">
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/grafana-1.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/grafana-1.png" alt="Grafana 설명 이미지 1/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>1 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+      <figure class="img-card">
+        <a href="../../images/2026-12-12/grafana-2.png" target="_blank" rel="noopener"><img src="../../images/2026-12-12/grafana-2.png" alt="Grafana 설명 이미지 2/2" loading="lazy" width="1080" height="1350"></a>
+        <figcaption>2 / 2 · 눌러서 크게 보기</figcaption>
+      </figure>
+    </div>
+    <p class="source">출처: buildwithclaude MCP 페이지 / grafana/mcp-grafana README</p>
+  </article>
+<nav class="item-nav" aria-label="같은 날 다른 항목"><a class="nav-prev" href="style-sampling.html"><small>← 이전 항목</small><span>style-sampling</span></a><a class="nav-day" href="../2026-12-12.html"><small>이 날짜</small><span>항목 목록</span></a><a class="nav-next" href="puppeteer.html"><small>다음 항목 →</small><span>Puppeteer</span></a></nav>
+</main>
+<footer class="site-footer">
+  <p>buildwithclaude.com 에서 매일 새로 소개한 스킬 · MCP 서버 · 플러그인을 초급 개발자 눈높이로 정리해요.</p>
+  <p class="muted">수치는 buildwithclaude 사이트 표기값이에요.</p>
+</footer>
+</body>
+</html>
